@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--azul:#14285e;--azul2:#1d3a86;--amarelo:#f7d330;--cinza:#eef1f6;--claro:#dce8f8;--check:#2b63d9;--texto:#0e1a3a}
+html,body{width:1080px;background:#ffffff;font-family:'Inter','Inter Display',sans-serif;color:var(--texto)}
+.pag{position:relative;width:1080px;padding:40px 56px 56px}
+/* título */
+.topo{position:relative;height:250px}
+.sirene{position:absolute;left:14px;top:26px;width:200px;height:190px}
+.faixa{position:absolute;left:230px;top:48px;right:4px;height:128px;background:var(--amarelo);border-radius:64px;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 rgba(20,40,94,.12)}
+.faixa span{font-family:'Inter Display';font-weight:900;font-size:104px;letter-spacing:-2px;color:var(--azul);line-height:1}
+.salva{position:absolute;left:380px;top:162px;padding:6px 34px 10px;background:var(--amarelo);border-radius:0 0 28px 28px;
+  font-weight:800;font-size:56px;color:var(--azul);letter-spacing:-1px;line-height:1}
+/* tabela */
+.tabela{margin-top:14px;border-radius:30px;overflow:hidden;border:2px solid #d5dbe6;box-shadow:0 10px 28px rgba(14,26,58,.10)}
+table{width:100%;border-collapse:separate;border-spacing:8px 0;background:#fff}
+th{background:var(--azul);color:#fff;border-radius:0 0 18px 18px;padding:16px 6px 14px;vertical-align:middle}
+th.ent{font-weight:800;font-size:34px;letter-spacing:.5px;width:188px}
+th .grande{display:block;font-family:'Inter Display';font-weight:900;font-size:58px;line-height:1}
+th .peq{display:block;font-weight:600;font-size:27px;margin-top:4px;color:#e9eefb}
+td{font-size:36px;text-align:center;padding:9px 4px;color:var(--texto);font-weight:500}
+td.h{font-weight:800;font-size:40px}
+tr:nth-child(even) td{background:var(--cinza)}
+tbody tr:last-child td{padding-bottom:14px}
+thead tr th:first-child{border-radius:0 0 18px 18px}
+/* cartões */
+.cartao{margin-top:22px;height:150px;border-radius:30px;background:#f4f6fa;border:2px solid #d5dbe6;display:flex;align-items:center;
+  padding:0 30px 0 34px;box-shadow:0 8px 22px rgba(14,26,58,.08)}
+.cartao.azul{background:var(--claro);border-color:#b9cdeb}
+.icone{width:96px;height:96px;flex:none}
+.div{width:3px;height:104px;background:var(--azul);margin:0 30px;border-radius:2px;flex:none}
+.nome{width:350px;flex:none}
+.nome b{display:block;font-family:'Inter Display';font-weight:900;font-size:70px;line-height:.95;color:var(--texto)}
+.nome i{display:block;font-style:normal;font-weight:700;font-size:25px;margin-top:6px;color:var(--texto)}
+.lista{flex:1;list-style:none}
+.lista li{display:flex;align-items:center;gap:14px;font-size:29px;font-weight:600;line-height:1.38;color:var(--texto)}
+.lista svg{width:30px;height:30px;flex:none}
+/* rodapé */
+.rodape{margin:30px auto 0;width:930px;height:132px;background:var(--azul);border:6px solid var(--amarelo);border-radius:70px;
+  display:flex;align-items:center;justify-content:center;gap:22px;transform:rotate(-1.5deg)}
+.rodape span{white-space:nowrap;font-family:'Inter Display';font-weight:900;font-style:italic;font-size:64px;letter-spacing:-1px;line-height:1}
+.rodape .b{color:#fff}.rodape .a{color:var(--amarelo)}
+</style></head>
+<body><div class="pag">
+  <div class="topo">
+    <svg class="sirene" viewBox="0 0 200 190">
+      <g stroke="#f7d330" stroke-width="10" stroke-linecap="round">
+        <line x1="22" y1="70" x2="44" y2="84"/><line x1="40" y1="26" x2="58" y2="48"/><line x1="96" y1="4" x2="98" y2="30"/>
+        <line x1="160" y1="26" x2="142" y2="48"/><line x1="182" y1="70" x2="158" y2="84"/>
+      </g>
+      <path d="M52 150 C52 96 70 62 100 62 C130 62 148 96 148 150 Z" fill="#1f3fd1"/>
+      <path d="M70 140 C70 104 82 82 98 78" stroke="#8fb0ff" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <rect x="34" y="148" width="132" height="30" rx="10" fill="#111827"/>
+    </svg>
+    <div class="faixa"><span>ATENÇÃO!</span></div>
+    <div class="salva">Já salva aí</div>
+  </div>
+
+  <div class="tabela"><table>
+    <thead><tr>
+      <th class="ent">ENTRADA</th>
+      <th><span class="grande">6x1</span><span class="peq">44h semanais</span></th>
+      <th><span class="grande">5x2</span><span class="peq">42h semanais</span></th>
+      <th><span class="grande">5x2</span><span class="peq">40h semanais</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="h">7h</td><td>7h às 15h20</td><td>7h às 16h24</td><td>7h às 16h</td></tr>
+      <tr><td class="h">8h</td><td>8h às 16h20</td><td>8h às 17h24</td><td>8h às 17h</td></tr>
+      <tr><td class="h">9h</td><td>9h às 17h20</td><td>9h às 18h24</td><td>9h às 18h</td></tr>
+      <tr><td class="h">10h</td><td>10h às 18h20</td><td>10h às 19h24</td><td>10h às 19h</td></tr>
+      <tr><td class="h">11h</td><td>11h às 19h20</td><td>11h às 20h24</td><td>11h às 20h</td></tr>
+      <tr><td class="h">12h</td><td>12h às 20h20</td><td>12h às 21h24</td><td>12h às 21h</td></tr>
+      <tr><td class="h">13h</td><td>13h às 21h20</td><td>13h às 22h24</td><td>13h às 22h</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="cartao">
+    <svg class="icone" viewBox="0 0 96 96" fill="none" stroke="#14285e" stroke-width="6" stroke-linejoin="round">
+      <rect x="8" y="16" width="80" height="72" rx="10"/><line x1="8" y1="36" x2="88" y2="36"/>
+      <line x1="28" y1="6" x2="28" y2="24" stroke-linecap="round"/><line x1="68" y1="6" x2="68" y2="24" stroke-linecap="round"/>
+      <g fill="#14285e" stroke="none"><rect x="20" y="46" width="11" height="10" rx="2"/><rect x="42" y="46" width="11" height="10" rx="2"/><rect x="64" y="46" width="11" height="10" rx="2"/>
+      <rect x="20" y="66" width="11" height="10" rx="2"/><rect x="42" y="66" width="11" height="10" rx="2"/><rect x="64" y="66" width="11" height="10" rx="2"/></g>
+    </svg>
+    <div class="div"></div>
+    <div class="nome"><b>6x1</b><i>Jornada de trabalho semanal</i></div>
+    <ul class="lista">
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>6 dias por semana</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>1 folga por semana</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>1 dia de descanso</li>
+    </ul>
+  </div>
+
+  <div class="cartao azul">
+    <svg class="icone" viewBox="0 0 96 96" fill="none" stroke="#14285e" stroke-width="7" stroke-linecap="round"><circle cx="48" cy="48" r="40"/><path d="M48 24v26l16 10"/></svg>
+    <div class="div"></div>
+    <div class="nome"><b>5x2</b><i>1ª etapa – 42 horas</i></div>
+    <ul class="lista">
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>5 dias por semana</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2 dias de folga</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2 dias de descanso</li>
+    </ul>
+  </div>
+
+  <div class="cartao">
+    <svg class="icone" viewBox="0 0 96 96" fill="none" stroke="#14285e" stroke-width="7" stroke-linecap="round"><circle cx="48" cy="48" r="40"/><path d="M48 24v26l16 10"/></svg>
+    <div class="div"></div>
+    <div class="nome"><b>5x2</b><i>2ª etapa – 40 horas</i></div>
+    <ul class="lista">
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>5 dias por semana</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2 dias de folga</li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2b63d9"/><path d="M8 15.5l4.5 4.5L22 10" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2 dias de descanso</li>
+    </ul>
+  </div>
+
+  <div class="rodape"><span class="b">SEM REDUÇÃO</span><span class="a">SALARIAL</span></div>
+</div></body></html>
