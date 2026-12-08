@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 08/12/2026, 18:29:36. 173 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -262,424 +262,423 @@ Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD13 · Os Doutores · Renata: domingo, 21h, a tarefa de sexta** (carrossel) · publicado: https://www.instagram.com/p/DfpYdkCEaNR/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD25 · Os Doutores · Dia a dia: Adriana, a agenda cheia que não deixava nada** (carrossel)
+- **16h30 · ODD25 · Os Doutores · Dia a dia: Adriana, a agenda cheia que não deixava nada** (carrossel) · publicado: https://www.instagram.com/p/Dfpz7AWILUi/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ05 · Os Doutores · Vesti o teu jaleco: a recepcionista que você contratou pela simpatia** (carrossel)
+- **18h00 · ODJ05 · Os Doutores · Vesti o teu jaleco: a recepcionista que você contratou pela simpatia** (carrossel) · publicado: https://www.instagram.com/p/Dfp-Po3ozlZ/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-01 · Reels · Vender é pecado?** (reels)
-- **20h00 · IA-E06 · Vídeo IA · Essa consultoria não funciona (Dra. Renata)** (reels)
+- **19h00 · TV-01 · Reels · Vender é pecado?** (reels) · publicado: https://www.instagram.com/reel/DfqFCwJtUrL/
+- **20h00 · IA-E06 · Vídeo IA · Essa consultoria não funciona (Dra. Renata)** (reels) · publicado: https://www.instagram.com/reel/DfqL-37z73w/
   - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
-- **20h30 · L4-25 · Pacientes particulares na psicologia, na nutrição e na fisioterapia** (carrossel)
+- **20h30 · L4-25 · Pacientes particulares na psicologia, na nutrição e na fisioterapia** (carrossel) · publicado: https://www.instagram.com/p/DfqPYeAkWfn/
   - Stories: Enquete: "De onde vem a maioria dos seus pacientes particulares?" · Indicação / Instagram / Google.
-- **21h00 · TW-04 · Dica de posicionamento: fisioterapeutas** (imagem)
-- **21h30 · L4-26 · Trocar de agência pela terceira vez não muda quem atende o WhatsApp.** (imagem)
+- **21h00 · TW-04 · Dica de posicionamento: fisioterapeutas** (imagem) · publicado: https://www.instagram.com/p/DfqSxcekS0v/
+- **21h30 · L4-26 · Trocar de agência pela terceira vez não muda quem atende o WhatsApp.** (imagem) · publicado: https://www.instagram.com/p/DfqWNLOG29D/
   - Stories: Enquete: "Quantas agências a sua clínica já teve?" · Uma / Duas / Três ou mais.
 
 ## sexta, 13/11
 
-- **06h00 · FST-02 · Frases da Semana · Story: Desconto dado no reflexo não fecha paciente. Ensina ele a pedir de novo** (story)
-- **06h00 · FS-34 · Frase da semana: Disciplina de dono é olhar o número mesmo quando ele está ruim. Principalmente quando está ruim** (imagem)
-- **06h30 · L4-04 · O paciente queria parcelar. Você deu 10% de desconto.** (imagem)
+- **06h00 · FST-02 · Frases da Semana · Story: Desconto dado no reflexo não fecha paciente. Ensina ele a pedir de novo** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4029387167495437929
+- **06h00 · FS-34 · Frase da semana: Disciplina de dono é olhar o número mesmo quando ele está ruim. Principalmente quando está ruim** (imagem) · publicado: https://www.instagram.com/p/DfrQl5flQQq/
+- **06h30 · L4-04 · O paciente queria parcelar. Você deu 10% de desconto.** (imagem) · publicado: https://www.instagram.com/p/DfrUAR-lXxV/
   - Stories: Caixinha: "Qual é a primeira coisa que a sua recepção oferece quando o paciente acha caro?"
-- **09h00 · ODD05 · Os Doutores · Dia a dia: Tânia, o atraso de um vira o atraso de todos** (carrossel)
+- **09h00 · ODD05 · Os Doutores · Dia a dia: Tânia, o atraso de um vira o atraso de todos** (carrossel) · publicado: https://www.instagram.com/p/DfrlM_tlEWE/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD14 · Os Doutores · Helena senta com o Gabriel: a conta da hora** (carrossel)
+- **12h30 · OD14 · Os Doutores · Helena senta com o Gabriel: a conta da hora** (carrossel) · publicado: https://www.instagram.com/p/Dfr9Qe2lnFc/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD26 · Os Doutores · Dia a dia: Leonardo, o curso de vendas e a mesma clínica** (carrossel)
+- **16h30 · ODD26 · Os Doutores · Dia a dia: Leonardo, o curso de vendas e a mesma clínica** (carrossel) · publicado: https://www.instagram.com/p/DfsYs8wFNta/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ10 · Os Doutores · Vesti o teu jaleco: a cunhada no financeiro** (carrossel)
+- **18h00 · ODJ10 · Os Doutores · Vesti o teu jaleco: a cunhada no financeiro** (carrossel) · publicado: https://www.instagram.com/p/DfsjBUwmFy7/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-07 · Reels · Ninguém entra na Ferrari só pra perguntar o preço** (reels)
-- **20h00 · IA-CI13 · Vídeo IA · O desconto que ninguém pediu (Dra. Sofia)** (reels)
+- **19h00 · TV-07 · Reels · Ninguém entra na Ferrari só pra perguntar o preço** (reels) · publicado: https://www.instagram.com/reel/Dfsp7NgJFlP/
+- **20h00 · IA-CI13 · Vídeo IA · O desconto que ninguém pediu (Dra. Sofia)** (reels) · publicado: https://www.instagram.com/reel/DfswtYpSLJ7/
   - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
-- **20h30 · L4-15 · Quanto custa uma secretária de verdade** (carrossel)
+- **20h30 · L4-15 · Quanto custa uma secretária de verdade** (carrossel) · publicado: https://www.instagram.com/p/Dfs0M4bmafk/
   - Stories: Enquete: "A sua recepção tem roteiro escrito?" · Tem / Está na cabeça dela.
-- **21h00 · TW-05 · Dica de posicionamento: nutricionistas** (imagem)
-- **21h30 · L4-16 · A sua melhor recepcionista sai quando alguém oferece R$ 300 a mais.** (imagem)
+- **21h00 · TW-05 · Dica de posicionamento: nutricionistas** (imagem) · publicado: https://www.instagram.com/p/Dfs3kVXDkN-/
+- **21h30 · L4-16 · A sua melhor recepcionista sai quando alguém oferece R$ 300 a mais.** (imagem) · publicado: https://www.instagram.com/p/Dfs7AAOERGE/
   - Stories: Enquete: "Você sabe o que faria a sua recepcionista ficar mais dois anos?" · Sei / Nunca perguntei.
 
 ## sábado, 14/11
 
-- **06h00 · FS-35 · Frase da semana: Agenda cheia de horário barato cansa igual e paga menos** (imagem)
-- **06h30 · ODM05 · Os Doutores · Frase de palco: desistir numa terça** (imagem)
-- **09h00 · ODD06 · Os Doutores · Dia a dia: Vinícius, 40 minutos de espera todo dia** (carrossel)
+- **06h00 · FS-35 · Frase da semana: Agenda cheia de horário barato cansa igual e paga menos** (imagem) · publicado: https://www.instagram.com/p/Dft1XWFlYOI/
+- **06h30 · ODM05 · Os Doutores · Frase de palco: desistir numa terça** (imagem) · publicado: https://www.instagram.com/p/Dft4zGSlg43/
+- **09h00 · ODD06 · Os Doutores · Dia a dia: Vinícius, 40 minutos de espera todo dia** (carrossel) · publicado: https://www.instagram.com/p/DfuKAVOm6ym/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD15 · Os Doutores · Notícia: o médico cansado e o plantão** (carrossel)
+- **12h30 · OD15 · Os Doutores · Notícia: o médico cansado e o plantão** (carrossel) · publicado: https://www.instagram.com/p/DfuiC6rlveI/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD27 · Os Doutores · Dia a dia: Camila, três agências e o mesmo problema** (carrossel)
+- **16h30 · ODD27 · Os Doutores · Dia a dia: Camila, três agências e o mesmo problema** (carrossel) · publicado: https://www.instagram.com/p/Dfu9g33GfDq/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ08 · Os Doutores · Vesti o teu jaleco: "quanto custa?" respondido com o preço seco** (carrossel)
+- **18h00 · ODJ08 · Os Doutores · Vesti o teu jaleco: "quanto custa?" respondido com o preço seco** (carrossel) · publicado: https://www.instagram.com/p/DfvH0Gfn0Oi/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-09 · Reels · Por que a foto da família engaja mais** (reels)
-- **20h00 · IA-E04 · Vídeo IA · Fala o preço pra mim (Dra. Sofia)** (reels)
+- **19h00 · TV-09 · Reels · Por que a foto da família engaja mais** (reels) · publicado: https://www.instagram.com/reel/DfvOoqXM1sT/
+- **20h00 · IA-E04 · Vídeo IA · Fala o preço pra mim (Dra. Sofia)** (reels) · publicado: https://www.instagram.com/reel/DfvVgSBBlbW/
   - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
-- **20h30 · ODM25 · Os Doutores · Frase de palco: recomendar com firmeza** (imagem)
-- **21h00 · TW-06 · Dica de posicionamento: psicólogos** (imagem)
-- **21h30 · L4-12 · Metade dos brasileiros quer resposta em até 5 minutos. A sua chega amanhã.** (imagem)
+- **20h30 · ODM25 · Os Doutores · Frase de palco: recomendar com firmeza** (imagem) · publicado: https://www.instagram.com/p/DfvY7fjDs_3/
+- **21h00 · TW-06 · Dica de posicionamento: psicólogos** (imagem) · publicado: https://www.instagram.com/p/DfvcXKslBNA/
+- **21h30 · L4-12 · Metade dos brasileiros quer resposta em até 5 minutos. A sua chega amanhã.** (imagem) · publicado: https://www.instagram.com/p/Dfvfy29nF9a/
   - Stories: Teste nos Stories: "Manda agora uma mensagem para a sua clínica e conta em quanto tempo responderam." Controle deslizante.
 
 ## domingo, 15/11
 
-- **06h00 · FS-03 · Frase da semana: Você cuida da saúde de todo mundo e marca a sua para o mês que vem** (imagem)
-- **06h30 · ODM11 · Os Doutores · Frase de palco: palestra e segunda-feira** (imagem)
-- **09h00 · ODD07 · Os Doutores · Dia a dia: Priscila, o convênio ficou com as melhores horas** (carrossel)
+- **06h00 · FS-03 · Frase da semana: Você cuida da saúde de todo mundo e marca a sua para o mês que vem** (imagem) · publicado: https://www.instagram.com/p/DfwaKPRHOar/
+- **06h30 · ODM11 · Os Doutores · Frase de palco: palestra e segunda-feira** (imagem) · publicado: https://www.instagram.com/p/Dfwdl9rlu0R/
+- **09h00 · ODD07 · Os Doutores · Dia a dia: Priscila, o convênio ficou com as melhores horas** (carrossel) · publicado: https://www.instagram.com/p/Dfwuy0HlW0K/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD20 · Os Doutores · Você saiu do plantão às 7h. Às 8h tava no consultório** (carrossel)
+- **12h30 · OD20 · Os Doutores · Você saiu do plantão às 7h. Às 8h tava no consultório** (carrossel) · publicado: https://www.instagram.com/p/DfxG2O1oLSu/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD28 · Os Doutores · Dia a dia: Sandro, a bio que só falava dele** (carrossel)
+- **16h30 · ODD28 · Os Doutores · Dia a dia: Sandro, a bio que só falava dele** (carrossel) · publicado: https://www.instagram.com/p/DfxiSvJFD6o/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ06 · Os Doutores · Vesti o teu jaleco: as férias que duraram três dias** (carrossel)
+- **18h00 · ODJ06 · Os Doutores · Vesti o teu jaleco: as férias que duraram três dias** (carrossel) · publicado: https://www.instagram.com/p/DfxsnWDmcQp/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-03 · Reels · Duvido que você faltasse à aula** (reels)
-- **20h00 · IA-PO02 · Vídeo IA · Mais um plantão (Dr. Caio)** (reels)
+- **19h00 · TV-03 · Reels · Duvido que você faltasse à aula** (reels) · publicado: https://www.instagram.com/reel/Dfxz01Lh1EQ/
+- **20h00 · IA-PO02 · Vídeo IA · Mais um plantão (Dr. Caio)** (reels) · publicado: https://www.instagram.com/reel/Dfx6XJFh8yx/
   - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
-- **21h00 · TW-07 · Dica de posicionamento: dermatologistas** (imagem)
-- **21h30 · L4-34 · Paciente satisfeito só avalia se alguém pedir. Paciente bravo não espera.** (imagem)
+- **21h00 · TW-07 · Dica de posicionamento: dermatologistas** (imagem) · publicado: https://www.instagram.com/p/DfyBKHhFfBs/
+- **21h30 · L4-34 · Paciente satisfeito só avalia se alguém pedir. Paciente bravo não espera.** (imagem) · publicado: https://www.instagram.com/p/DfyElw6FDgv/
   - Stories: Domingo sem venda. Enquete: "A sua clínica pede avaliação no Google?" · Pede / Não pede.
 
 ## segunda, 16/11
 
-- **06h00 · FS-04 · Frase da semana: A conversa difícil que você adia sai mais cara a cada segunda-feira** (imagem)
-- **06h30 · ODM06 · Os Doutores · Frase de palco: cobrar bem é respeito** (imagem)
-- **09h00 · ODD08 · Os Doutores · Dia a dia: Gustavo, o Novembro Azul que não voltou** (carrossel)
+- **06h00 · FS-04 · Frase da semana: A conversa difícil que você adia sai mais cara a cada segunda-feira** (imagem) · publicado: https://www.instagram.com/p/Dfy-9IclmAz/
+- **06h30 · ODM06 · Os Doutores · Frase de palco: cobrar bem é respeito** (imagem) · publicado: https://www.instagram.com/p/DfzCYzNFbuX/
+- **09h00 · ODD08 · Os Doutores · Dia a dia: Gustavo, o Novembro Azul que não voltou** (carrossel) · publicado: https://www.instagram.com/p/DfzTmVRlX3O/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD17 · Os Doutores · Você acordou hoje: agenda cheia, mês no zero** (carrossel)
+- **12h30 · OD17 · Os Doutores · Você acordou hoje: agenda cheia, mês no zero** (carrossel) · publicado: https://www.instagram.com/p/DfzrofBm8iY/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD29 · Os Doutores · Dia a dia: Viviane, o dia 30 que chegava de surpresa** (carrossel)
+- **16h30 · ODD29 · Os Doutores · Dia a dia: Viviane, o dia 30 que chegava de surpresa** (carrossel) · publicado: https://www.instagram.com/p/Df0HF_qm_zq/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ22 · Os Doutores · Vesti o teu jaleco: a terceira falta do dia, sem aviso** (carrossel)
+- **18h00 · ODJ22 · Os Doutores · Vesti o teu jaleco: a terceira falta do dia, sem aviso** (carrossel) · publicado: https://www.instagram.com/p/Df0RaZjgTDI/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-06 · Reels · A moeda mais cara de hoje** (reels)
-- **20h00 · IA-E02 · Vídeo IA · Depende do mês (Dra. Helena)** (reels)
+- **19h00 · TV-06 · Reels · A moeda mais cara de hoje** (reels) · publicado: https://www.instagram.com/reel/Df0YOXqtmRv/
+- **20h00 · IA-E02 · Vídeo IA · Depende do mês (Dra. Helena)** (reels) · publicado: https://www.instagram.com/reel/Df0fHwChz62/
   - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
-- **21h00 · TW-08 · Dica de posicionamento: harmonização facial** (imagem)
-- **21h30 · L4-24 · Um terço dos agendamentos online acontece depois que a sua recepção vai embora.** (imagem)
+- **21h00 · TW-08 · Dica de posicionamento: harmonização facial** (imagem) · publicado: https://www.instagram.com/p/Df0l9ATjdVb/
+- **21h30 · L4-24 · Um terço dos agendamentos online acontece depois que a sua recepção vai embora.** (imagem) · publicado: https://www.instagram.com/p/Df0pY5jEcTZ/
   - Stories: Enquete: "O que o paciente recebe se mandar mensagem para a sua clínica às 21h?" · Resposta / Silêncio.
 
 ## terça, 17/11
 
-- **06h00 · FS-36 · Frase da semana: Ninguém pede demissão de uma vez. Pede um pouco por dia, enquanto você não percebe** (imagem)
-- **06h30 · L4-30 · Paciente que falta sem aviso ocupa o horário de quem pagaria.** (imagem)
+- **06h00 · FS-36 · Frase da semana: Ninguém pede demissão de uma vez. Pede um pouco por dia, enquanto você não percebe** (imagem) · publicado: https://www.instagram.com/p/Df1jwAIFv_2/
+- **06h30 · L4-30 · Paciente que falta sem aviso ocupa o horário de quem pagaria.** (imagem) · publicado: https://www.instagram.com/p/Df1nL08myE4/
   - Stories: Enquete: "A sua clínica confirma todos os pacientes na véspera?" · Todos / Alguns / Nenhum.
-- **08h30 · GC-02 · 4 mensagens para o orçamento parado** (carrossel)
+- **08h30 · GC-02 · 4 mensagens para o orçamento parado** (carrossel) · publicado: https://www.instagram.com/p/Df10-Kqm-ht/
   - Stories: telas prontas em Conteudo/2026-10-22_stories-orcamento (ST-GC-02)
-- **09h00 · ODD09 · Os Doutores · Dia a dia: Alessandra, o retorno que não dava pra marcar** (carrossel)
+- **09h00 · ODD09 · Os Doutores · Dia a dia: Alessandra, o retorno que não dava pra marcar** (carrossel) · publicado: https://www.instagram.com/p/Df14ZZim2J_/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD21 · Os Doutores · Ricardo: 25 anos e um telefone fixo** (carrossel)
+- **12h30 · OD21 · Os Doutores · Ricardo: 25 anos e um telefone fixo** (carrossel) · publicado: https://www.instagram.com/p/Df2QcEzIGpU/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD30 · Os Doutores · Dia a dia: Gisele, a reforma pra ver se dava lucro** (carrossel)
+- **16h30 · ODD30 · Os Doutores · Dia a dia: Gisele, a reforma pra ver se dava lucro** (carrossel) · publicado: https://www.instagram.com/p/Df2tT0rifsb/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ12 · Os Doutores · Vesti o teu jaleco: o print do concorrente mais barato** (carrossel)
+- **18h00 · ODJ12 · Os Doutores · Vesti o teu jaleco: o print do concorrente mais barato** (carrossel) · publicado: https://www.instagram.com/p/Df22Nh5I5b_/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h30 · GC-05 · Tabela pronta não sabe quanto custa a sua hora** (carrossel)
-- **19h00 · TV-11 · Reels · Quero ser o mais conhecido** (reels)
-- 20h00 · teste de vídeo com IA (você posta)
-- **21h00 · TW-09 · Dica de posicionamento: fonoaudiólogos** (imagem)
-- **21h30 · L4-32 · O paciente decide no consultório. A recepção só confirma.** (imagem)
+- **18h30 · GC-05 · Tabela pronta não sabe quanto custa a sua hora** (carrossel) · publicado: https://www.instagram.com/p/Df25nzmlHEz/
+- **19h00 · TV-11 · Reels · Quero ser o mais conhecido** (reels) · publicado: https://www.instagram.com/reel/Df29Cf9BlYr/
+- **20h00 · IA-CI15 · Vídeo IA · Recepção lotada não é paciente bem atendido** (reels) · publicado: https://www.instagram.com/reel/Df3D44Tht4G/
+  - Lembrete: Ative o rótulo de IA no Reels publicado (a API não marca).
+- **21h00 · TW-09 · Dica de posicionamento: fonoaudiólogos** (imagem) · publicado: https://www.instagram.com/p/Df3Kv17jH2F/
+- **21h30 · L4-32 · O paciente decide no consultório. A recepção só confirma.** (imagem) · publicado: https://www.instagram.com/p/Df3OLk9jA3w/
   - Stories: Enquete: "Quem fala do tratamento com o paciente na sua clínica?" · Eu / A recepção.
 
 ## quarta, 18/11
 
-- **06h00 · FST-03 · Frases da Semana · Story: A recepcionista que você não treinou está falando com o seu paciente agora** (story)
-- **06h00 · FS-37 · Frase da semana: Falta sem aviso não é azar. É confirmação que ninguém fez** (imagem)
-- **06h30 · ODM07 · Os Doutores · Frase de palco: errar pequeno** (imagem)
-- **09h00 · ODD10 · Os Doutores · Dia a dia: Felipe, acabou a resina no meio do atendimento** (carrossel)
+- **06h00 · FST-03 · Frases da Semana · Story: A recepcionista que você não treinou está falando com o seu paciente agora** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4033011046067965277
+- **06h00 · FS-37 · Frase da semana: Falta sem aviso não é azar. É confirmação que ninguém fez** (imagem) · publicado: https://www.instagram.com/p/Df4IkXtG5XA/
+- **06h30 · ODM07 · Os Doutores · Frase de palco: errar pequeno** (imagem) · publicado: https://www.instagram.com/p/Df4L-sRIOzc/
+- **09h00 · ODD10 · Os Doutores · Dia a dia: Felipe, acabou a resina no meio do atendimento** (carrossel) · publicado: https://www.instagram.com/p/Df4dL_DFqWa/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD19 · Os Doutores · Sofia: 'a Kelly te passa os valores'** (carrossel)
+- **12h30 · OD19 · Os Doutores · Sofia: 'a Kelly te passa os valores'** (carrossel) · publicado: https://www.instagram.com/p/Df41P2fEU0l/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD31 · Os Doutores · Dia a dia: Renato, R$ 100 mil de faturamento e o maior funcionário** (carrossel)
+- **16h30 · ODD31 · Os Doutores · Dia a dia: Renato, R$ 100 mil de faturamento e o maior funcionário** (carrossel) · publicado: https://www.instagram.com/p/Df5QrhhlLob/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ09 · Os Doutores · Vesti o teu jaleco: a guia do imposto chegou** (carrossel)
+- **18h00 · ODJ09 · Os Doutores · Vesti o teu jaleco: a guia do imposto chegou** (carrossel) · publicado: https://www.instagram.com/p/Df5bAXyAaFe/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-10 · Reels · Editorias no Instagram** (reels)
+- **19h00 · TV-10 · Reels · Editorias no Instagram** (reels) · publicado: https://www.instagram.com/reel/Df5h0J2BymS/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 19/11
 
-- **06h00 · FS-38 · Frase da semana: Feedback guardado para a avaliação de fim de ano chega onze meses atrasado** (imagem)
-- **06h30 · ODM12 · Os Doutores · Frase de palco: quem pergunta cresce** (imagem)
-- **09h00 · ODD11 · Os Doutores · Dia a dia: Simone, o pacote de sessões sem controle** (carrossel)
+- **06h00 · FS-38 · Frase da semana: Feedback guardado para a avaliação de fim de ano chega onze meses atrasado** (imagem) · publicado: https://www.instagram.com/p/Df6tV1ekT57/
+- **06h30 · ODM12 · Os Doutores · Frase de palco: quem pergunta cresce** (imagem) · publicado: https://www.instagram.com/p/Df6wxq2FiLL/
+- **09h00 · ODD11 · Os Doutores · Dia a dia: Simone, o pacote de sessões sem controle** (carrossel) · publicado: https://www.instagram.com/p/Df7B-ocFdQ3/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD16 · Os Doutores · Lucas senta com o Gabriel: o WhatsApp, não o Instagram** (carrossel)
+- **12h30 · OD16 · Os Doutores · Lucas senta com o Gabriel: o WhatsApp, não o Instagram** (carrossel) · publicado: https://www.instagram.com/p/Df7aCQ_mx49/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD32 · Os Doutores · Dia a dia: Flávia, a pauta estava no WhatsApp da recepção** (carrossel)
+- **16h30 · ODD32 · Os Doutores · Dia a dia: Flávia, a pauta estava no WhatsApp da recepção** (carrossel) · publicado: https://www.instagram.com/p/Df71fKDiaZa/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ16 · Os Doutores · Vesti o teu jaleco: duas comerciais, um paciente e a comissão** (carrossel)
+- **18h00 · ODJ16 · Os Doutores · Vesti o teu jaleco: duas comerciais, um paciente e a comissão** (carrossel) · publicado: https://www.instagram.com/p/Df7_zKcgZgq/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-02 · Reels · Você estudou madrugada adentro** (reels)
+- **19h00 · TV-02 · Reels · Você estudou madrugada adentro** (reels) · publicado: https://www.instagram.com/reel/Df8GnNwRaco/
 - 20h00 · teste de vídeo com IA (você posta)
-- **21h30 · ODM13 · Os Doutores · Frase de palco: em casa às 21h** (imagem)
+- **21h30 · ODM13 · Os Doutores · Frase de palco: em casa às 21h** (imagem) · publicado: https://www.instagram.com/p/Df8XxXMgXgd/
 
 ## sexta, 20/11
 
-- **06h00 · OD18 · Os Doutores · Frase: o feriado testa a clínica** (imagem)
-- **06h30 · FST-04 · Frases da Semana · Story: Seu melhor colaborador está vendo como você trata o pior** (story)
-- **09h00 · ODD12 · Os Doutores · Dia a dia: Juliana, o recibo do reembolso que demora** (carrossel)
+- **06h00 · OD18 · Os Doutores · Frase: o feriado testa a clínica** (imagem) · publicado: https://www.instagram.com/p/Df9SIl4FeDN/
+- **06h30 · FST-04 · Frases da Semana · Story: Seu melhor colaborador está vendo como você trata o pior** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4034475698601440522
+- **09h00 · ODD12 · Os Doutores · Dia a dia: Juliana, o recibo do reembolso que demora** (carrossel) · publicado: https://www.instagram.com/p/Df9mxrzlTRV/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD33 · Os Doutores · Dia a dia: Murilo, o orçamento que ninguém entendeu em casa** (carrossel)
+- **16h30 · ODD33 · Os Doutores · Dia a dia: Murilo, o orçamento que ninguém entendeu em casa** (carrossel) · publicado: https://www.instagram.com/p/Df-aR-fFh-e/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ11 · Os Doutores · Vesti o teu jaleco: a demissão que você adia desde março** (carrossel)
+- **18h00 · ODJ11 · Os Doutores · Vesti o teu jaleco: a demissão que você adia desde março** (carrossel) · publicado: https://www.instagram.com/p/Df-kk5HFnig/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **19h00 · TV-12 · Reels · As melhores oportunidades acontecem offline** (reels)
+- **19h00 · TV-12 · Reels · As melhores oportunidades acontecem offline** (reels) · publicado: https://www.instagram.com/reel/Df-rdf4sSqq/
 - 20h00 · teste de vídeo com IA (você posta)
-- **21h30 · ODM14 · Os Doutores · Frase de palco: clínica ou emprego** (imagem)
+- **21h30 · ODM14 · Os Doutores · Frase de palco: clínica ou emprego** (imagem) · publicado: https://www.instagram.com/p/Df-8kOnjeFz/
 
 ## sábado, 21/11
 
-- **06h00 · FS-39 · Frase da semana: Reunião de equipe sem número na mesa vira sessão de desabafo** (imagem)
-- **06h30 · ODM08 · Os Doutores · Frase de palco: quem cuida da tua clínica** (imagem)
-- **09h00 · ODD13 · Os Doutores · Dia a dia: Diego, a clínica que fecha pro almoço** (carrossel)
+- **06h00 · FS-39 · Frase da semana: Reunião de equipe sem número na mesa vira sessão de desabafo** (imagem) · publicado: https://www.instagram.com/p/Df_27e9kfiz/
+- **06h30 · ODM08 · Os Doutores · Frase de palco: quem cuida da tua clínica** (imagem) · publicado: https://www.instagram.com/p/Df_6XU0GxtP/
+- **09h00 · ODD13 · Os Doutores · Dia a dia: Diego, a clínica que fecha pro almoço** (carrossel) · publicado: https://www.instagram.com/p/DgALklJkXOp/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD22 · Os Doutores · Mauro: cortou o cafezinho, economizou R$ 180** (carrossel)
+- **12h30 · OD22 · Os Doutores · Mauro: cortou o cafezinho, economizou R$ 180** (carrossel) · publicado: https://www.instagram.com/p/DgAjnFJG1db/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD34 · Os Doutores · Dia a dia: Heloísa, a IA que respondeu o que não devia** (carrossel)
+- **16h30 · ODD34 · Os Doutores · Dia a dia: Heloísa, a IA que respondeu o que não devia** (carrossel) · publicado: https://www.instagram.com/p/DgA_FC8mYzC/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ14 · Os Doutores · Vesti o teu jaleco: o lead que chegou às 20h** (carrossel)
+- **18h00 · ODJ14 · Os Doutores · Vesti o teu jaleco: o lead que chegou às 20h** (carrossel) · publicado: https://www.instagram.com/p/DgBJYIIkry9/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 22/11
 
-- **06h00 · FS-05 · Frase da semana: Você abriu uma clínica para ter liberdade. Quantos domingos ela já te devolveu** (imagem)
-- **06h30 · FR-08 · Liberdade não é trabalhar menos. É não precisar estar em tudo.** (imagem)
+- **06h00 · FS-05 · Frase da semana: Você abriu uma clínica para ter liberdade. Quantos domingos ela já te devolveu** (imagem) · publicado: https://www.instagram.com/p/DgCbuVykfUU/
+- **06h30 · FR-08 · Liberdade não é trabalhar menos. É não precisar estar em tudo.** (imagem) · publicado: https://www.instagram.com/p/DgCfKKKm1VG/
   - Stories: Repostar nos Stories com a pergunta da enquete do dia por cima.
-- **09h00 · ODD14 · Os Doutores · Dia a dia: Patrícia, a indicação que ninguém agradeceu** (carrossel)
+- **09h00 · ODD14 · Os Doutores · Dia a dia: Patrícia, a indicação que ninguém agradeceu** (carrossel) · publicado: https://www.instagram.com/p/DgCwX0qIMFY/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD23 · Os Doutores · Sofia senta com o Gabriel: quem vende é você** (carrossel)
+- **12h30 · OD23 · Os Doutores · Sofia senta com o Gabriel: quem vende é você** (carrossel) · publicado: https://www.instagram.com/p/DgDIaAxGhIh/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD35 · Os Doutores · Dia a dia: Aline, o desconto antes do pedido** (carrossel)
+- **16h30 · ODD35 · Os Doutores · Dia a dia: Aline, o desconto antes do pedido** (carrossel) · publicado: https://www.instagram.com/p/DgDj3dRGknM/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ27 · Os Doutores · Vesti o teu jaleco: três parcelas atrasadas e ninguém quer cobrar** (carrossel)
+- **18h00 · ODJ27 · Os Doutores · Vesti o teu jaleco: três parcelas atrasadas e ninguém quer cobrar** (carrossel) · publicado: https://www.instagram.com/p/DgDuMA0o0sF/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
-- **21h30 · ODM15 · Os Doutores · Frase de palco: a conversa difícil** (imagem)
+- **21h30 · ODM15 · Os Doutores · Frase de palco: a conversa difícil** (imagem) · publicado: https://www.instagram.com/p/DgEGJ7JDXQR/
 
 ## segunda, 23/11
 
-- **06h00 · FS-06 · Frase da semana: Motivação dura até terça. Rotina de olhar o número dura o ano** (imagem)
-- **06h30 · ODM09 · Os Doutores · Frase de palco: a equipe não lê pensamento** (imagem)
-- **09h00 · ODD15 · Os Doutores · Dia a dia: Márcio, primeiro dia e já no telefone** (carrossel)
+- **06h00 · FS-06 · Frase da semana: Motivação dura até terça. Rotina de olhar o número dura o ano** (imagem) · publicado: https://www.instagram.com/p/DgFAhOzoa-m/
+- **06h30 · ODM09 · Os Doutores · Frase de palco: a equipe não lê pensamento** (imagem) · publicado: https://www.instagram.com/p/DgFD8-hmyYn/
+- **09h00 · ODD15 · Os Doutores · Dia a dia: Márcio, primeiro dia e já no telefone** (carrossel) · publicado: https://www.instagram.com/p/DgFVKaTFiKb/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD24 · Os Doutores · Paula: quantos voltaram? 'Muitos'** (carrossel)
+- **12h30 · OD24 · Os Doutores · Paula: quantos voltaram? 'Muitos'** (carrossel) · publicado: https://www.instagram.com/p/DgFtMw7FIMj/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD36 · Os Doutores · Dia a dia: Cristiano, a clínica que fazia de tudo** (carrossel)
+- **16h30 · ODD36 · Os Doutores · Dia a dia: Cristiano, a clínica que fazia de tudo** (carrossel) · publicado: https://www.instagram.com/p/DgGIqy7mCal/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ15 · Os Doutores · Vesti o teu jaleco: você é o gerente mais caro da clínica** (carrossel)
+- **18h00 · ODJ15 · Os Doutores · Vesti o teu jaleco: você é o gerente mais caro da clínica** (carrossel) · publicado: https://www.instagram.com/p/DgGS95ij0oj/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h30 · GC-17 · Remédio de nível 4 em clínica de nível 1** (carrossel)
+- **18h30 · GC-17 · Remédio de nível 4 em clínica de nível 1** (carrossel) · publicado: https://www.instagram.com/p/DgGWZ5Gj7LT/
   - Stories: Manhã: enquete de 4 opções "Em que nível você acha que a sua clínica está?" · N1 / N2 / N3 / N4. Tarde: o quadro com os 4 níveis. Noite: link do diagnóstico.
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 24/11
 
-- **06h00 · FS-40 · Frase da semana: Quem não tem tempo para treinar a equipe arruma tempo para refazer o trabalho dela** (imagem)
-- **06h30 · ODM16 · Os Doutores · Frase de palco: agenda cheia e boleto** (imagem)
-- **09h00 · ODD16 · Os Doutores · Dia a dia: Elaine, 25 minutos de cadastro no balcão** (carrossel)
+- **06h00 · FS-40 · Frase da semana: Quem não tem tempo para treinar a equipe arruma tempo para refazer o trabalho dela** (imagem) · publicado: https://www.instagram.com/p/DgHlUMTm3Xr/
+- **06h30 · ODM16 · Os Doutores · Frase de palco: agenda cheia e boleto** (imagem) · publicado: https://www.instagram.com/p/DgHov4Glg9G/
+- **09h00 · ODD16 · Os Doutores · Dia a dia: Elaine, 25 minutos de cadastro no balcão** (carrossel) · publicado: https://www.instagram.com/p/DgH59ISlqdU/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD61 · Os Doutores · Henrique: a quarta agência e o mesmo 'lead ruim'** (carrossel)
+- **12h30 · OD61 · Os Doutores · Henrique: a quarta agência e o mesmo 'lead ruim'** (carrossel) · publicado: https://www.instagram.com/p/DgISADRkamL/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD37 · Os Doutores · Dia a dia: Sabrina, a mesma paciente em duas clínicas** (carrossel)
+- **16h30 · ODD37 · Os Doutores · Dia a dia: Sabrina, a mesma paciente em duas clínicas** (carrossel) · publicado: https://www.instagram.com/p/DgItekqo1TT/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ17 · Os Doutores · Vesti o teu jaleco: 12x sem juros: quem paga é você** (carrossel)
+- **18h00 · ODJ17 · Os Doutores · Vesti o teu jaleco: 12x sem juros: quem paga é você** (carrossel) · publicado: https://www.instagram.com/p/DgI3xsYo4CY/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 25/11
 
-- **06h00 · FST-05 · Frases da Semana · Story: Toda vez que você responde paciente às 23h, você ensina que pode** (story)
-- **06h00 · FS-41 · Frase da semana: Você não está sem tempo. Está fazendo tarefa que não é sua** (imagem)
-- **06h30 · ODM10 · Os Doutores · Frase de palco: crescer dá medo** (imagem)
-- **09h00 · ODD17 · Os Doutores · Dia a dia: Wagner, quem desmarcou foi o doutor** (carrossel)
+- **06h00 · FST-05 · Frases da Semana · Story: Toda vez que você responde paciente às 23h, você ensina que pode** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4038084472654387659
+- **06h00 · FS-41 · Frase da semana: Você não está sem tempo. Está fazendo tarefa que não é sua** (imagem) · publicado: https://www.instagram.com/p/DgKKIYYFVR0/
+- **06h30 · ODM10 · Os Doutores · Frase de palco: crescer dá medo** (imagem) · publicado: https://www.instagram.com/p/DgKNiytEcsg/
+- **09h00 · ODD17 · Os Doutores · Dia a dia: Wagner, quem desmarcou foi o doutor** (carrossel) · publicado: https://www.instagram.com/p/DgKev6Mm8gm/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD26 · Os Doutores · Caio senta com o Gabriel: a conta do plantão** (carrossel)
+- **12h30 · OD26 · Os Doutores · Caio senta com o Gabriel: a conta do plantão** (carrossel) · publicado: https://www.instagram.com/p/DgK2yhqm6PN/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD38 · Os Doutores · Dia a dia: Valter, 480 pacientes que ninguém chamou** (carrossel)
+- **16h30 · ODD38 · Os Doutores · Dia a dia: Valter, 480 pacientes que ninguém chamou** (carrossel) · publicado: https://www.instagram.com/p/DgLSRJYGRam/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ19 · Os Doutores · Vesti o teu jaleco: a sobrinha que cuida do Instagram** (carrossel)
+- **18h00 · ODJ19 · Os Doutores · Vesti o teu jaleco: a sobrinha que cuida do Instagram** (carrossel) · publicado: https://www.instagram.com/p/DgLcj-0GQtb/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 26/11
 
-- **06h00 · FS-42 · Frase da semana: Crescer sem regra escrita só aumenta o tamanho da bagunça** (imagem)
-- **06h30 · ODM17 · Os Doutores · Frase de palco: quem compra pelo desconto** (imagem)
-- **09h00 · ODD18 · Os Doutores · Dia a dia: Raquel, a cortesia sem regra** (carrossel)
+- **06h00 · FS-42 · Frase da semana: Crescer sem regra escrita só aumenta o tamanho da bagunça** (imagem) · publicado: https://www.instagram.com/p/DgMu55QFvxp/
+- **06h30 · ODM17 · Os Doutores · Frase de palco: quem compra pelo desconto** (imagem) · publicado: https://www.instagram.com/p/DgMyVmjFdNd/
+- **09h00 · ODD18 · Os Doutores · Dia a dia: Raquel, a cortesia sem regra** (carrossel) · publicado: https://www.instagram.com/p/DgNDiyoG_Z8/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD27 · Os Doutores · Joana: sem férias desde 2023, e agora a 5x2** (carrossel)
+- **12h30 · OD27 · Os Doutores · Joana: sem férias desde 2023, e agora a 5x2** (carrossel) · publicado: https://www.instagram.com/p/DgNblEgHCfB/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD39 · Os Doutores · Dia a dia: Letícia, o WhatsApp pessoal às 23h10** (carrossel)
+- **16h30 · ODD39 · Os Doutores · Dia a dia: Letícia, o WhatsApp pessoal às 23h10** (carrossel) · publicado: https://www.instagram.com/p/DgN3DQzoGyU/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ29 · Os Doutores · Vesti o teu jaleco: o regime de imposto que ninguém revisa** (carrossel)
+- **18h00 · ODJ29 · Os Doutores · Vesti o teu jaleco: o regime de imposto que ninguém revisa** (carrossel) · publicado: https://www.instagram.com/p/DgOBWolGQuK/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 27/11
 
-- **06h00 · FST-06 · Frases da Semana · Story: Na Black Friday, todo mundo baixa o preço. Pouca gente sabe quanto custa a própria hora** (story)
-- **06h00 · FS-43 · Frase da semana: Daqui a cinco anos, sua clínica vai ser a soma das segundas-feiras que você levou a sério** (imagem)
-- **06h30 · L3-17 · Um terço do lucro** (imagem)
+- **06h00 · FST-06 · Frases da Semana · Story: Na Black Friday, todo mundo baixa o preço. Pouca gente sabe quanto custa a própria hora** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4039534026910570660
+- **06h00 · FS-43 · Frase da semana: Daqui a cinco anos, sua clínica vai ser a soma das segundas-feiras que você levou a sério** (imagem) · publicado: https://www.instagram.com/p/DgPTuMrm145/
+- **06h30 · L3-17 · Um terço do lucro** (imagem) · publicado: https://www.instagram.com/p/DgPXIgHFoU8/
   - Stories: Repost às 12h com a pergunta: "Você sabia que 10% era um terço?" · Sabia / Não sabia.
-- **09h00 · ODD19 · Os Doutores · Dia a dia: Caetano, a sala alugada e a recepção de brinde** (carrossel)
+- **09h00 · ODD19 · Os Doutores · Dia a dia: Caetano, a sala alugada e a recepção de brinde** (carrossel) · publicado: https://www.instagram.com/p/DgPoVlJnBKS/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD25 · Os Doutores · Comparação: a Black Friday e os orçamentos parados** (carrossel)
+- **12h30 · OD25 · Os Doutores · Comparação: a Black Friday e os orçamentos parados** (carrossel) · publicado: https://www.instagram.com/p/DgQBntMGjYw/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD40 · Os Doutores · Dia a dia: Samuel, o segundo expediente** (carrossel)
+- **16h30 · ODD40 · Os Doutores · Dia a dia: Samuel, o segundo expediente** (carrossel) · publicado: https://www.instagram.com/p/DgQb1wgFh0j/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ18 · Os Doutores · Vesti o teu jaleco: qual é a promoção de Black Friday?** (carrossel)
+- **18h00 · ODJ18 · Os Doutores · Vesti o teu jaleco: qual é a promoção de Black Friday?** (carrossel) · publicado: https://www.instagram.com/p/DgQmI8Plmou/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 28/11
 
-- **06h00 · FS-44 · Frase da semana: Quem atende o dia inteiro e gerencia à noite está fazendo dois trabalhos e cobrando um** (imagem)
-- **06h30 · ODM18 · Os Doutores · Frase de palco: elogio em público** (imagem)
-- **09h00 · ODD20 · Os Doutores · Dia a dia: Mônica, o sistema que ninguém usa** (carrossel)
+- **06h00 · FS-44 · Frase da semana: Quem atende o dia inteiro e gerencia à noite está fazendo dois trabalhos e cobrando um** (imagem) · publicado: https://www.instagram.com/p/DgR4fo_FsX3/
+- **06h30 · ODM18 · Os Doutores · Frase de palco: elogio em público** (imagem) · publicado: https://www.instagram.com/p/DgR77bDm-Kn/
+- **09h00 · ODD20 · Os Doutores · Dia a dia: Mônica, o sistema que ninguém usa** (carrossel) · publicado: https://www.instagram.com/p/DgSNI9Ym-N4/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD30 · Os Doutores · Renata senta com o Gabriel: 'a consultoria não funciona'** (carrossel)
+- **12h30 · OD30 · Os Doutores · Renata senta com o Gabriel: 'a consultoria não funciona'** (carrossel) · publicado: https://www.instagram.com/p/DgSlMqQkW1-/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD41 · Os Doutores · Dia a dia: Denise, 28 anos de formada e 4 avaliações** (carrossel)
+- **16h30 · ODD41 · Os Doutores · Dia a dia: Denise, 28 anos de formada e 4 avaliações** (carrossel) · publicado: https://www.instagram.com/p/DgTAqU0o26D/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ23 · Os Doutores · Vesti o teu jaleco: o retorno grátis que virou terceira consulta** (carrossel)
+- **18h00 · ODJ23 · Os Doutores · Vesti o teu jaleco: o retorno grátis que virou terceira consulta** (carrossel) · publicado: https://www.instagram.com/p/DgTK8iZH1XY/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 29/11
 
-- **06h00 · FS-07 · Frase da semana: Seus filhos não vão lembrar do faturamento de novembro. Vão lembrar se você estava lá** (imagem)
-- **06h30 · ODM19 · Os Doutores · Frase de palco: quem mantém aberta** (imagem)
-- **09h00 · ODD21 · Os Doutores · Dia a dia: Rogério, dois preços pro mesmo tratamento** (carrossel)
+- **06h00 · FS-07 · Frase da semana: Seus filhos não vão lembrar do faturamento de novembro. Vão lembrar se você estava lá** (imagem) · publicado: https://www.instagram.com/p/DgUdSgVHARK/
+- **06h30 · ODM19 · Os Doutores · Frase de palco: quem mantém aberta** (imagem) · publicado: https://www.instagram.com/p/DgUguP-Fl0j/
+- **09h00 · ODD21 · Os Doutores · Dia a dia: Rogério, dois preços pro mesmo tratamento** (carrossel) · publicado: https://www.instagram.com/p/DgUx8GKkZ12/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD29 · Os Doutores · Lúcia: o orçamento de outubro no 'depois eu vejo'** (carrossel)
+- **12h30 · OD29 · Os Doutores · Lúcia: o orçamento de outubro no 'depois eu vejo'** (carrossel) · publicado: https://www.instagram.com/p/DgVJ9tRm_0Z/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD42 · Os Doutores · Dia a dia: Fernanda, o retorno de 30 dias que virou metade da agenda** (carrossel)
+- **16h30 · ODD42 · Os Doutores · Dia a dia: Fernanda, o retorno de 30 dias que virou metade da agenda** (carrossel) · publicado: https://www.instagram.com/p/DgVlb4jH4Y5/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ13 · Os Doutores · Vesti o teu jaleco: a funcionária antiga que manda mais que você** (carrossel)
+- **18h00 · ODJ13 · Os Doutores · Vesti o teu jaleco: a funcionária antiga que manda mais que você** (carrossel) · publicado: https://www.instagram.com/p/DgVvvd9mfMD/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 30/11
 
-- **06h00 · FS-08 · Frase da semana: Hoje o mês fecha. Você sabe quanto entrou ou vai descobrir pelo extrato** (imagem)
-- **06h30 · ODM20 · Os Doutores · Frase de palco: achar que foi um bom mês** (imagem)
-- **09h00 · ODD22 · Os Doutores · Dia a dia: Larissa, o pós que ninguém escreveu** (carrossel)
+- **06h00 · FS-08 · Frase da semana: Hoje o mês fecha. Você sabe quanto entrou ou vai descobrir pelo extrato** (imagem) · publicado: https://www.instagram.com/p/DgXCFcsm3HH/
+- **06h30 · ODM20 · Os Doutores · Frase de palco: achar que foi um bom mês** (imagem) · publicado: https://www.instagram.com/p/DgXFhKEnGn4/
+- **09h00 · ODD22 · Os Doutores · Dia a dia: Larissa, o pós que ninguém escreveu** (carrossel) · publicado: https://www.instagram.com/p/DgXWvSakQBe/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **12h30 · OD31 · Os Doutores · Débora: recorde de vendas em outubro, caixa no vermelho em novembro** (carrossel)
+- **12h30 · OD31 · Os Doutores · Débora: recorde de vendas em outubro, caixa no vermelho em novembro** (carrossel) · publicado: https://www.instagram.com/p/DgXuwMslArr/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD43 · Os Doutores · Dia a dia: Hugo, o antes e depois que identificou a paciente** (carrossel)
+- **16h30 · ODD43 · Os Doutores · Dia a dia: Hugo, o antes e depois que identificou a paciente** (carrossel) · publicado: https://www.instagram.com/p/DgYKPdzD04U/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ21 · Os Doutores · Vesti o teu jaleco: hoje vence a primeira parcela do 13º** (carrossel)
+- **18h00 · ODJ21 · Os Doutores · Vesti o teu jaleco: hoje vence a primeira parcela do 13º** (carrossel) · publicado: https://www.instagram.com/p/DgYUijlgZKw/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 01/12
 
-- **06h00 · FS-45 · Frase da semana: Desconto dado no reflexo não fecha paciente. Ensina ele a pedir de novo** (imagem)
-- **06h30 · L4-10 · A agenda de janeiro se enche em dezembro. Ou fica vazia.** (imagem)
+- **06h00 · FS-45 · Frase da semana: Desconto dado no reflexo não fecha paciente. Ensina ele a pedir de novo** (imagem) · publicado: https://www.instagram.com/p/DgZm4PcFlsG/
+- **06h30 · L4-10 · A agenda de janeiro se enche em dezembro. Ou fica vazia.** (imagem) · publicado: https://www.instagram.com/p/DgZqUBmG3FX/
   - Stories: Enquete: "Como está a sua agenda de janeiro hoje?" · Cheia / Pela metade / Em branco.
-- **12h30 · OD32 · Os Doutores · Lúcia senta com o Gabriel: as três mensagens** (carrossel)
+- **12h30 · OD32 · Os Doutores · Lúcia senta com o Gabriel: as três mensagens** (carrossel) · publicado: https://www.instagram.com/p/DgaTjjjHOBV/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD44 · Os Doutores · Dia a dia: Carla, dois donos e as mesmas 24 horas** (carrossel)
+- **16h30 · ODD44 · Os Doutores · Dia a dia: Carla, dois donos e as mesmas 24 horas** (carrossel) · publicado: https://www.instagram.com/p/DgavCLpDxhy/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ25 · Os Doutores · Vesti o teu jaleco: o pedido de aumento** (carrossel)
+- **18h00 · ODJ25 · Os Doutores · Vesti o teu jaleco: o pedido de aumento** (carrossel) · publicado: https://www.instagram.com/p/Dga5V0jo5H9/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 02/12
 
-- **06h00 · FST-07 · Frases da Semana · Story: Planilha que ninguém abre é só um arquivo bonito** (story)
-- **06h00 · FS-46 · Frase da semana: A recepcionista que você não treinou está falando com o seu paciente agora** (imagem)
-- **06h30 · ODM21 · Os Doutores · Frase de palco: dezembro abre janeiro** (imagem)
-- **12h30 · OD33 · Os Doutores · Você acordou hoje com 47 mensagens** (carrossel)
+- **06h00 · FST-07 · Frases da Semana · Story: Planilha que ninguém abre é só um arquivo bonito** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4043157910885238764
+- **06h00 · FS-46 · Frase da semana: A recepcionista que você não treinou está falando com o seu paciente agora** (imagem) · publicado: https://www.instagram.com/p/DgcLsv_oP1Z/
+- **06h30 · ODM21 · Os Doutores · Frase de palco: dezembro abre janeiro** (imagem) · publicado: https://www.instagram.com/p/DgcPG3BlV6z/
+- **12h30 · OD33 · Os Doutores · Você acordou hoje com 47 mensagens** (carrossel) · publicado: https://www.instagram.com/p/Dgc4XBioH-Y/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD45 · Os Doutores · Dia a dia: Rodrigo, janeiro se enche em dezembro** (carrossel)
+- **16h30 · ODD45 · Os Doutores · Dia a dia: Rodrigo, janeiro se enche em dezembro** (carrossel) · publicado: https://www.instagram.com/p/DgdTz5qmtW9/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ28 · Os Doutores · Vesti o teu jaleco: o orçamento de R$ 8 mil que ninguém ligou** (carrossel)
+- **18h00 · ODJ28 · Os Doutores · Vesti o teu jaleco: o orçamento de R$ 8 mil que ninguém ligou** (carrossel) · publicado: https://www.instagram.com/p/DgdeH4_D2mq/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 03/12
 
-- **06h00 · OD34 · Os Doutores · Frase: o paciente não some** (imagem)
+- **06h00 · OD34 · Os Doutores · Frase: o paciente não some** (imagem) · publicado: https://www.instagram.com/p/DgeweInm12W/
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD46 · Os Doutores · Dia a dia: Luciana, o recesso que avisou "no começo de janeiro"** (carrossel)
+- **16h30 · ODD46 · Os Doutores · Dia a dia: Luciana, o recesso que avisou "no começo de janeiro"** (carrossel) · publicado: https://www.instagram.com/p/Dgf4olFiapF/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ24 · Os Doutores · Vesti o teu jaleco: a escala de dezembro sem o 6x1** (carrossel)
+- **18h00 · ODJ24 · Os Doutores · Vesti o teu jaleco: a escala de dezembro sem o 6x1** (carrossel) · publicado: https://www.instagram.com/p/DggC7KTD0r6/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 04/12
 
-- **06h00 · FST-08 · Frases da Semana · Story: A equipe faz o que você confere. O resto ela faz quando dá** (story)
-- **06h00 · FS-47 · Frase da semana: Seu melhor colaborador está vendo como você trata o pior** (imagem)
-- **06h30 · ODM22 · Os Doutores · Frase de palco: como foi tratado** (imagem)
-- **12h30 · OD35 · Os Doutores · Bia senta com o Gabriel: fecha o caderno** (carrossel)
+- **06h00 · FST-08 · Frases da Semana · Story: A equipe faz o que você confere. O resto ela faz quando dá** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4044607455929759957
+- **06h00 · FS-47 · Frase da semana: Seu melhor colaborador está vendo como você trata o pior** (imagem) · publicado: https://www.instagram.com/p/DghVS6_lv41/
+- **06h30 · ODM22 · Os Doutores · Frase de palco: como foi tratado** (imagem) · publicado: https://www.instagram.com/p/DghYsorlipB/
+- **12h30 · OD35 · Os Doutores · Bia senta com o Gabriel: fecha o caderno** (carrossel) · publicado: https://www.instagram.com/p/DgiB8Dqm20P/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **16h30 · ODD47 · Os Doutores · Dia a dia: Edson, a meta de crescer** (carrossel)
+- **16h30 · ODD47 · Os Doutores · Dia a dia: Edson, a meta de crescer** (carrossel) · publicado: https://www.instagram.com/p/DgidasMmitX/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
-- **18h00 · ODJ30 · Os Doutores · Vesti o teu jaleco: você cobrou R$ 400. Quanto sobrou?** (carrossel)
+- **18h00 · ODJ30 · Os Doutores · Vesti o teu jaleco: você cobrou R$ 400. Quanto sobrou?** (carrossel) · publicado: https://www.instagram.com/p/DgintpvoFjO/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 05/12
 
-- **06h00 · FS-48 · Frase da semana: Toda vez que você responde paciente às 23h, você ensina que pode** (imagem)
-- **06h30 · L4-18 · Se tudo passa por você, a clínica fecha quando você tira férias.** (imagem)
+- **06h00 · FS-48 · Frase da semana: Toda vez que você responde paciente às 23h, você ensina que pode** (imagem) · publicado: https://www.instagram.com/p/Dgj6DwElqcZ/
+- **06h30 · L4-18 · Se tudo passa por você, a clínica fecha quando você tira férias.** (imagem) · publicado: https://www.instagram.com/p/Dgj9fhaG0Xu/
   - Stories: Enquete: "Quando foi a sua última semana sem responder a clínica?" · Este ano / Não lembro.
-- **12h30 · OD37 · Os Doutores · Fernando senta com o Gabriel: a conta da troca** (carrossel)
+- **12h30 · OD37 · Os Doutores · Fernando senta com o Gabriel: a conta da troca** (carrossel) · publicado: https://www.instagram.com/p/Dgkmu1YlIiH/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h00 · ODJ26 · Os Doutores · Vesti o teu jaleco: o repasse do convênio atrasou e a folha vence segunda** (carrossel)
+- **18h00 · ODJ26 · Os Doutores · Vesti o teu jaleco: o repasse do convênio atrasou e a folha vence segunda** (carrossel) · publicado: https://www.instagram.com/p/DglMgloj-HE/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 06/12
 
-- **06h00 · FS-09 · Frase da semana: Dezembro cansa quem passou o ano inteiro fazendo o trabalho de três pessoas** (imagem)
-- **06h30 · L4-20 · Você planeja as férias da família e não planeja o ano da clínica.** (imagem)
+- **06h00 · FS-09 · Frase da semana: Dezembro cansa quem passou o ano inteiro fazendo o trabalho de três pessoas** (imagem) · publicado: https://www.instagram.com/p/Dgme2qhHOLR/
+- **06h30 · L4-20 · Você planeja as férias da família e não planeja o ano da clínica.** (imagem) · publicado: https://www.instagram.com/p/DgmiSXDIWMY/
   - Stories: Domingo sem venda. Repost com a pergunta: "A sua clínica tem meta para 2027 escrita?"
-- **12h30 · OD36 · Os Doutores · Marina: voltou do congresso com a terceira máquina em 48 parcelas** (carrossel)
+- **12h30 · OD36 · Os Doutores · Marina: voltou do congresso com a terceira máquina em 48 parcelas** (carrossel) · publicado: https://www.instagram.com/p/DgnLiKHoRYS/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 07/12
 
-- **06h00 · FS-10 · Frase da semana: O ano que vem se decide nas três semanas que ainda sobram deste** (imagem)
-- **06h30 · L4-22 · O aluguel reajusta todo ano. A sua consulta está no preço de 2022.** (imagem)
+- **06h00 · FS-10 · Frase da semana: O ano que vem se decide nas três semanas que ainda sobram deste** (imagem) · publicado: https://www.instagram.com/p/DgpDpm4lmZ9/
+- **06h30 · L4-22 · O aluguel reajusta todo ano. A sua consulta está no preço de 2022.** (imagem) · publicado: https://www.instagram.com/p/DgpHFQDG5Dv/
   - Stories: Enquete: "Em que ano você reajustou a sua consulta pela última vez?" · 2026 / Antes disso.
-- **12h30 · OD38 · Os Doutores · Débora senta com o Gabriel: a margem de cada procedimento e a regra do desconto** (carrossel)
+- **12h30 · OD38 · Os Doutores · Débora senta com o Gabriel: a margem de cada procedimento e a regra do desconto** (carrossel) · publicado: https://www.instagram.com/p/DgpwU_XlceE/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h30 · L4-23 · Vai reajustar o preço em janeiro? Avise em dezembro.** (carrossel)
+- **18h30 · L4-23 · Vai reajustar o preço em janeiro? Avise em dezembro.** (carrossel) · publicado: https://www.instagram.com/p/Dgqi_e7GIn8/
   - Stories: Caixinha: "Você vai reajustar em janeiro?" e resposta com a frase do balcão.
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 08/12
 
-- **06h00 · FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito** (imagem)
-- **06h30 · ODM23 · Os Doutores · Frase de palco: uma coisa por semana** (imagem)
-- **12h30 · OD39 · Os Doutores · Paula senta com o Gabriel: os quatro números** (carrossel)
+- **12h30 · OD39 · Os Doutores · Paula senta com o Gabriel: os quatro números** (carrossel) · publicado: https://www.instagram.com/p/Dgs2PJHmfYZ/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
@@ -689,6 +688,7 @@ Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com en
 - **06h00 · FST-09 · Frases da Semana · Story: Contratar rápido para apagar incêndio costuma acender o próximo** (story)
 - **06h00 · FS-50 · Frase da semana: A equipe faz o que você confere. O resto ela faz quando dá** (imagem)
 - **06h30 · ODM24 · Os Doutores · Frase de palco: quem já confiou em você** (imagem)
+- **07h00 · PR-01 · Reels · Palestra: o teste do celular** (reels)
 - **12h30 · OD40 · Os Doutores · Marina senta com o Gabriel: quantas sessões pagam a máquina** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -697,6 +697,7 @@ Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com en
 ## quinta, 10/12
 
 - **06h00 · FS-51 · Frase da semana: Contratar rápido para apagar incêndio costuma acender o próximo** (imagem)
+- **07h00 · PR-02 · Reels · Palestra: a dor de toda consultoria** (reels)
 - **12h30 · OD41 · Os Doutores · O lado da Kelly** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -708,6 +709,7 @@ Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com en
 
 - **06h00 · FST-10 · Frases da Semana · Story: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (story)
 - **06h00 · FS-52 · Frase da semana: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (imagem)
+- **07h00 · PR-03 · Reels · Palestra: depois do expediente, quem responde?** (reels)
 - **12h30 · OD42 · Os Doutores · Joana senta com o Gabriel: o sábado** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -1528,3 +1530,5 @@ Gerada em 12/11/2026, 14:47:43. 352 posts agendados, 3 pendentes. Stories com en
 - **GC-20 · Você está aqui. Mas está aqui?**: data comemorativa já passou (12/10/2026)
 - **GC-21 · A conta da sessão de R$ 80**: data comemorativa já passou (13/10/2026)
 - **GC-11 · A consulta que ninguém marca**: data comemorativa já passou (18/10/2026)
+- **FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito**: data comemorativa já passou (08/12/2026)
+- **ODM23 · Os Doutores · Frase de palco: uma coisa por semana**: data comemorativa já passou (08/12/2026)

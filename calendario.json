@@ -3108,7 +3108,7 @@
       "quando": "2026-11-16T20:30:00-03:00",
       "tipo": "carrossel",
       "status": "pausado",
-      "pendencia": "",
+      "pendencia": "data comemorativa já passou (16/11/2026)",
       "obs": "",
       "stories": "Repost + enquete \"Você fecha o mês olhando o quê?\" · O extrato / Um painel.",
       "legenda": "Fechamento do mês da clínica: o extrato do banco conta o que já aconteceu.\n\nDuas clínicas, o mesmo dia 30. Uma descobre o boleto, discute a comissão e esquece os orçamentos. A outra olha 4 números: ocupação, faltas, orçamentos e caixa.\n\nA diferença não é o faturamento. É saber o que vem antes de chegar.\n\nManda para o seu sócio antes do fechamento de novembro.\n\n#gestaodeclinicas #gestaofinanceira #donodeclinica #indicadores",
@@ -3340,6 +3340,23 @@
       "origem": "Tutoria de Vendas",
       "fixo": true,
       "capa": "midia/2026-11-17_tv-11/capa.jpg"
+    },
+    {
+      "id": "IA-CI15",
+      "titulo": "Vídeo IA · Recepção lotada não é paciente bem atendido",
+      "quando": "2026-11-17T20:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "Ative o rótulo de IA no Reels publicado (a API não marca).",
+      "stories": "",
+      "legenda": "Recepção lotada não quer dizer paciente bem atendido.\n\nOntem, 14h47: \"quero marcar uma consulta com a ginecologista\".\n19h27: \"Qual seu convênio?\". Ela respondeu. Ninguém mais respondeu.\nHoje, 11h52: ela passou na clínica, com a filha, pra marcar pessoalmente. Ouviu: \"pelo WhatsApp é bem mais rápido\".\n\n280 minutos pra primeira resposta, e a consulta não foi marcada (números de exemplo). A recepção cheia esconde quem desistiu antes de entrar.\n\nQuem atende o balcão não dá conta do WhatsApp ao mesmo tempo. Separa as funções e mede uma coisa toda semana: quanto tempo leva a primeira resposta.\n\nManda pra quem precisa ver, curte aqui e comenta EXAME que eu avalio o atendimento da tua clínica.\n\nVídeo criado com IA. Personagens e clínica fictícios, situações reais. Números de simulação.\n\n#gestaodeclinicas #atendimento #recepcao",
+      "midias": [
+        "midia/2026-11-17_ia-ci15/reels.mp4"
+      ],
+      "origem": "serie-ia",
+      "fixo": true,
+      "capa": "midia/2026-11-17_ia-ci15/capa.jpg"
     },
     {
       "id": "TW-09",
@@ -5414,7 +5431,7 @@
       "quando": "2026-12-01T18:30:00-03:00",
       "tipo": "carrossel",
       "status": "pausado",
-      "pendencia": "",
+      "pendencia": "data comemorativa já passou (01/12/2026)",
       "obs": "",
       "stories": "Repost + enquete \"Como está a sua agenda de janeiro hoje?\" · Cheia / Pela metade / Em branco.",
       "legenda": "Agenda de janeiro: ela se enche em dezembro ou fica vazia.\n\nEm muita clínica, dezembro lota e janeiro esvazia. A diferença entre as duas não é sorte. É o que cada uma faz numa segunda de dezembro.\n\nLista de quem precisa voltar, ligação com data, tabela de 2027 decidida e escala de férias combinada com a equipe.\n\nManda para o seu sócio antes da reunião de segunda.\n\n#gestaodeclinicas #planejamento #donodeclinica #gestaoemsaude",
@@ -6055,8 +6072,8 @@
       "titulo": "Frase da semana: Planilha que ninguém abre é só um arquivo bonito",
       "quando": "2026-12-08T06:00:00-03:00",
       "tipo": "imagem",
-      "status": "agendado",
-      "pendencia": "",
+      "status": "pendente",
+      "pendencia": "data comemorativa já passou (08/12/2026)",
       "obs": "",
       "stories": "",
       "legenda": "Planilha que ninguém abre é só um arquivo bonito.\n\nIndicador serve para decidir. Escolha três números, um dia fixo na semana e uma pessoa responsável por trazer. O resto pode esperar.\n\nSalva para montar a sua rotina de números.\n\n#gestaodeclinicas #indicadores #donodeclinica",
@@ -6072,8 +6089,8 @@
       "titulo": "Os Doutores · Frase de palco: uma coisa por semana",
       "quando": "2026-12-08T06:30:00-03:00",
       "tipo": "imagem",
-      "status": "agendado",
-      "pendencia": "",
+      "status": "pendente",
+      "pendencia": "data comemorativa já passou (08/12/2026)",
       "obs": "",
       "stories": "",
       "legenda": "Quem tenta mudar tudo de uma vez muda por duas semanas e volta pro que era. Eu vejo isso dentro de clínica desde 2009.\n\nO que muda uma clínica é uma coisa por semana, com alguém perguntando se foi feita. Parece pouco. Em um ano, são 52.\n\nComenta a coisa que você vai mudar essa semana.\n\n#gestaodeclinicas #donodeclinica #rotina",
@@ -6178,6 +6195,23 @@
       "fixo": true
     },
     {
+      "id": "PR-01",
+      "titulo": "Reels · Palestra: o teste do celular",
+      "quando": "2026-12-09T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Em toda palestra eu peço a mesma coisa: pega o celular e chama uma clínica, como se você fosse paciente.\n\nÉ o teste de atendimento mais simples que existe. E ele sempre puxa a pergunta que ninguém gosta de responder: o paciente que vocês não deram retorno, quanto está custando isso?\n\nPaciente sem retorno não aparece no extrato. Mas a conta chega.\n\nFaz o teste hoje com a sua clínica e conta aqui quanto tempo levou a resposta.\n\n#gestaodeclinicas #atendimento #palestra",
+      "midias": [
+        "midia/2026-12-09_pr-01/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-09_pr-01/capa.jpg"
+    },
+    {
       "id": "OD40",
       "titulo": "Os Doutores · Marina senta com o Gabriel: quantas sessões pagam a máquina",
       "quando": "2026-12-09T12:30:00-03:00",
@@ -6253,6 +6287,23 @@
       "origem": "2026-12-10_frase-semana-51",
       "fixo": true,
       "frase": true
+    },
+    {
+      "id": "PR-02",
+      "titulo": "Reels · Palestra: a dor de toda consultoria",
+      "quando": "2026-12-10T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Desde 2009 eu entro em clínicas. E uma dor aparece no começo de quase toda consultoria: o atendimento.\n\nO tempo do profissional está indo para tarefa administrativa, e não para o paciente. 47% dos profissionais de saúde no Brasil passam menos tempo com o paciente e mais com tarefa administrativa do que há cinco anos.\n\nFonte: Philips, Future Health Index 2025 (relatório Brasil).\n\nManda para um colega que termina o dia respondendo mensagem.\n\n#gestaodeclinicas #atendimento #saude",
+      "midias": [
+        "midia/2026-12-10_pr-02/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-10_pr-02/capa.jpg"
     },
     {
       "id": "OD41",
@@ -6352,6 +6403,23 @@
       "origem": "2026-12-11_frase-semana-52",
       "fixo": true,
       "frase": true
+    },
+    {
+      "id": "PR-03",
+      "titulo": "Reels · Palestra: depois do expediente, quem responde?",
+      "quando": "2026-12-11T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Acabou o expediente e o WhatsApp da clínica continua chegando. Quem responde?\n\nA atendente não pode ficar com o celular da clínica depois do horário, por causa da hora extra. E durante o dia, a prioridade dela é o paciente que está na clínica e o que os doutores precisam.\n\nMensagem fora do horário precisa de um processo que não dependa de alguém de plantão.\n\nQuem responde o WhatsApp da sua clínica depois das 18h? Comenta aqui.\n\n#gestaodeclinicas #whatsapp #recepcao",
+      "midias": [
+        "midia/2026-12-11_pr-03/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-11_pr-03/capa.jpg"
     },
     {
       "id": "OD42",
@@ -9723,23 +9791,6 @@
       ],
       "origem": "2027-03-30_od152",
       "fixo": true
-    },
-    {
-      "id": "IA-CI15",
-      "titulo": "Vídeo IA · Recepção lotada não é paciente bem atendido",
-      "quando": "2026-11-17T20:00:00-03:00",
-      "tipo": "reels",
-      "status": "agendado",
-      "pendencia": "",
-      "obs": "Ative o rótulo de IA no Reels publicado (a API não marca).",
-      "stories": "",
-      "legenda": "Recepção lotada não quer dizer paciente bem atendido.\n\nOntem, 14h47: \"quero marcar uma consulta com a ginecologista\".\n19h27: \"Qual seu convênio?\". Ela respondeu. Ninguém mais respondeu.\nHoje, 11h52: ela passou na clínica, com a filha, pra marcar pessoalmente. Ouviu: \"pelo WhatsApp é bem mais rápido\".\n\n280 minutos pra primeira resposta, e a consulta não foi marcada (números de exemplo). A recepção cheia esconde quem desistiu antes de entrar.\n\nQuem atende o balcão não dá conta do WhatsApp ao mesmo tempo. Separa as funções e mede uma coisa toda semana: quanto tempo leva a primeira resposta.\n\nManda pra quem precisa ver, curte aqui e comenta EXAME que eu avalio o atendimento da tua clínica.\n\nVídeo criado com IA. Personagens e clínica fictícios, situações reais. Números de simulação.\n\n#gestaodeclinicas #atendimento #recepcao",
-      "midias": [
-        "midia/2026-11-17_ia-ci15/reels.mp4"
-      ],
-      "origem": "serie-ia",
-      "fixo": true,
-      "capa": "midia/2026-11-17_ia-ci15/capa.jpg"
     }
   ],
   "liberados": [
