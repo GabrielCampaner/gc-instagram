@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 08/12/2026, 18:29:36. 173 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 08/12/2026, 18:43:58. 176 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -720,6 +720,7 @@ Gerada em 08/12/2026, 18:29:36. 173 posts agendados, 5 pendentes. Stories com en
 ## sábado, 12/12
 
 - **06h00 · FS-53 · Frase da semana: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (imagem)
+- **07h00 · PR-04 · Reels · Palestra: o colega blogueirinho** (reels)
 - **12h30 · OD43 · Os Doutores · Joana: sábado, 7h, a clínica fechada e o WhatsApp não** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -728,6 +729,7 @@ Gerada em 08/12/2026, 18:29:36. 173 posts agendados, 5 pendentes. Stories com en
 ## domingo, 13/12
 
 - **06h00 · FS-11 · Frase da semana: A equipe não lê o que você pensa. Ela repete o que você tolera** (imagem)
+- **07h00 · PR-05 · Reels · Palestra: eu demito a atendente?** (reels)
 - **12h30 · OD44 · Os Doutores · Carolina: a matéria no portal e o caixa negativo** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -738,6 +740,7 @@ Gerada em 08/12/2026, 18:29:36. 173 posts agendados, 5 pendentes. Stories com en
 - **06h00 · FS-12 · Frase da semana: Se só você fecha orçamento, toda folga sua custa faturamento** (imagem)
 - **06h30 · L4-36 · Comissão sem regra escrita é briga com data marcada.** (imagem)
   - Stories: Enquete: "A regra de comissão da sua clínica está escrita?" · Está / Está na cabeça.
+- **07h00 · PR-06 · Reels · Palestra: não administra a clínica sem exame** (reels)
 - **12h30 · OD45 · Os Doutores · Mauro senta com o Gabriel: o dinheiro que não entrou** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)

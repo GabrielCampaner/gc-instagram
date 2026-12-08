@@ -6506,6 +6506,23 @@
       "frase": true
     },
     {
+      "id": "PR-04",
+      "titulo": "Reels · Palestra: o colega blogueirinho",
+      "quando": "2026-12-12T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Tem dono de clínica preocupado porque o colega que virou blogueirinho está faturando muito.\n\nA preocupação não muda a sua agenda. O que muda é entender o que mudou no mercado: como o paciente procura, escolhe e marca hoje. E estudar isso antes de criticar quem já entendeu.\n\nManda para um colega que ainda reclama do blogueirinho.\n\n#gestaodeclinicas #marketingmedico #posicionamento",
+      "midias": [
+        "midia/2026-12-12_pr-04/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-12_pr-04/capa.jpg"
+    },
+    {
       "id": "L3-30",
       "titulo": "A recepcionista saiu",
       "quando": "2026-12-12T10:00:00-03:00",
@@ -6591,6 +6608,23 @@
       "frase": true
     },
     {
+      "id": "PR-05",
+      "titulo": "Reels · Palestra: eu demito a atendente?",
+      "quando": "2026-12-13T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "No fim de semana, uma cliente pegou o celular e viu que as atendentes não estavam vendendo a campanha de Black Friday que a gente montou. Não estavam oferecendo do jeito que era para oferecer.\n\nE aí, eu demito? Não. Às vezes essa atendente tem uma função muito boa na clínica.\n\nAntes de trocar a pessoa, confira se ela tem roteiro, meta e alguém acompanhando as conversas. Sem isso, a próxima vai fazer igual.\n\nNa sua clínica, quem confere as conversas do WhatsApp? Comenta aqui.\n\n#gestaodeclinicas #equipe #recepcao",
+      "midias": [
+        "midia/2026-12-13_pr-05/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-13_pr-05/capa.jpg"
+    },
+    {
       "id": "L3-38",
       "titulo": "58% com burnout",
       "quando": "2026-12-13T08:30:00-03:00",
@@ -6661,6 +6695,23 @@
       "origem": "2026-12-14_frase-comissao",
       "fixo": true,
       "frase": true
+    },
+    {
+      "id": "PR-06",
+      "titulo": "Reels · Palestra: não administra a clínica sem exame",
+      "quando": "2026-12-14T07:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Você não trataria um paciente sem nenhum exame. Então não administre a sua clínica sem exame.\n\nAgenda, conversão, retorno e margem são os exames da clínica. Quem não mede decide no escuro, e paga caro pela decisão.\n\nSalva e faz o exame da sua clínica esta semana.\n\n#gestaodeclinicas #gestaoemsaude #donodeclinica",
+      "midias": [
+        "midia/2026-12-14_pr-06/reels.mp4"
+      ],
+      "origem": "palestra-rasan-25-11",
+      "fixo": true,
+      "capa": "midia/2026-12-14_pr-06/capa.jpg"
     },
     {
       "id": "OD45",
