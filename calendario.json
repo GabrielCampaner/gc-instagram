@@ -6068,39 +6068,6 @@
       "origem": "2026-12-07_whatsapp-pessoal"
     },
     {
-      "id": "FS-49",
-      "titulo": "Frase da semana: Planilha que ninguém abre é só um arquivo bonito",
-      "quando": "2026-12-08T06:00:00-03:00",
-      "tipo": "imagem",
-      "status": "pendente",
-      "pendencia": "data comemorativa já passou (08/12/2026)",
-      "obs": "",
-      "stories": "",
-      "legenda": "Planilha que ninguém abre é só um arquivo bonito.\n\nIndicador serve para decidir. Escolha três números, um dia fixo na semana e uma pessoa responsável por trazer. O resto pode esperar.\n\nSalva para montar a sua rotina de números.\n\n#gestaodeclinicas #indicadores #donodeclinica",
-      "midias": [
-        "midia/2026-12-08_frase-semana-49/01.jpg"
-      ],
-      "origem": "2026-12-08_frase-semana-49",
-      "fixo": true,
-      "frase": true
-    },
-    {
-      "id": "ODM23",
-      "titulo": "Os Doutores · Frase de palco: uma coisa por semana",
-      "quando": "2026-12-08T06:30:00-03:00",
-      "tipo": "imagem",
-      "status": "pendente",
-      "pendencia": "data comemorativa já passou (08/12/2026)",
-      "obs": "",
-      "stories": "",
-      "legenda": "Quem tenta mudar tudo de uma vez muda por duas semanas e volta pro que era. Eu vejo isso dentro de clínica desde 2009.\n\nO que muda uma clínica é uma coisa por semana, com alguém perguntando se foi feita. Parece pouco. Em um ano, são 52.\n\nComenta a coisa que você vai mudar essa semana.\n\n#gestaodeclinicas #donodeclinica #rotina",
-      "midias": [
-        "midia/2026-12-08_odm23/01.jpg"
-      ],
-      "origem": "2026-12-08_odm23",
-      "fixo": true
-    },
-    {
       "id": "OD39",
       "titulo": "Os Doutores · Paula senta com o Gabriel: os quatro números",
       "quando": "2026-12-08T12:30:00-03:00",
@@ -6504,6 +6471,22 @@
       "origem": "2026-12-12_frase-semana-53",
       "fixo": true,
       "frase": true
+    },
+    {
+      "id": "ODM23",
+      "titulo": "Os Doutores · Frase de palco: uma coisa por semana",
+      "quando": "2026-12-12T06:30:00-03:00",
+      "tipo": "imagem",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Quem tenta mudar tudo de uma vez muda por duas semanas e volta pro que era. Eu vejo isso dentro de clínica desde 2009.\n\nO que muda uma clínica é uma coisa por semana, com alguém perguntando se foi feita. Parece pouco. Em um ano, são 52.\n\nComenta a coisa que você vai mudar essa semana.\n\n#gestaodeclinicas #donodeclinica #rotina",
+      "midias": [
+        "midia/2026-12-12_odm23/01.jpg"
+      ],
+      "origem": "2026-12-12_odm23",
+      "fixo": true
     },
     {
       "id": "PR-04",
@@ -7031,6 +7014,23 @@
       ],
       "origem": "2026-12-18_od49",
       "fixo": true
+    },
+    {
+      "id": "FS-49",
+      "titulo": "Frase da semana: Planilha que ninguém abre é só um arquivo bonito",
+      "quando": "2026-12-19T06:00:00-03:00",
+      "tipo": "imagem",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Planilha que ninguém abre é só um arquivo bonito.\n\nIndicador serve para decidir. Escolha três números, um dia fixo na semana e uma pessoa responsável por trazer. O resto pode esperar.\n\nSalva para montar a sua rotina de números.\n\n#gestaodeclinicas #indicadores #donodeclinica",
+      "midias": [
+        "midia/2026-12-08_frase-semana-49/01.jpg"
+      ],
+      "origem": "2026-12-08_frase-semana-49",
+      "fixo": true,
+      "frase": true
     },
     {
       "id": "OD50",

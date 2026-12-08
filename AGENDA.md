@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 08/12/2026, 19:06:47. 179 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -720,6 +720,7 @@ Gerada em 08/12/2026, 19:06:47. 179 posts agendados, 5 pendentes. Stories com en
 ## sábado, 12/12
 
 - **06h00 · FS-53 · Frase da semana: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (imagem)
+- **06h30 · ODM23 · Os Doutores · Frase de palco: uma coisa por semana** (imagem)
 - **07h00 · PR-04 · Reels · Palestra: o colega blogueirinho** (reels)
 - **12h30 · OD43 · Os Doutores · Joana: sábado, 7h, a clínica fechada e o WhatsApp não** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
@@ -787,6 +788,7 @@ Gerada em 08/12/2026, 19:06:47. 179 posts agendados, 5 pendentes. Stories com en
 
 ## sábado, 19/12
 
+- **06h00 · FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito** (imagem)
 - **12h30 · OD50 · Os Doutores · Ricardo senta com o Gabriel: ele tem razão** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -1536,5 +1538,3 @@ Gerada em 08/12/2026, 19:06:47. 179 posts agendados, 5 pendentes. Stories com en
 - **GC-20 · Você está aqui. Mas está aqui?**: data comemorativa já passou (12/10/2026)
 - **GC-21 · A conta da sessão de R$ 80**: data comemorativa já passou (13/10/2026)
 - **GC-11 · A consulta que ninguém marca**: data comemorativa já passou (18/10/2026)
-- **FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito**: data comemorativa já passou (08/12/2026)
-- **ODM23 · Os Doutores · Frase de palco: uma coisa por semana**: data comemorativa já passou (08/12/2026)
