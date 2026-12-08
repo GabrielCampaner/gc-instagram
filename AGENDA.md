@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 08/12/2026, 18:58:49. 180 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 08/12/2026, 19:06:47. 179 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -780,7 +780,6 @@ Gerada em 08/12/2026, 18:58:49. 180 posts agendados, 5 pendentes. Stories com en
 ## sexta, 18/12
 
 - **06h00 · FST-12 · Frases da Semana · Story: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (story)
-- **07h00 · PR-10 · Reels · Palestra: duas horas por dia custam quanto** (reels)
 - **12h30 · OD49 · Os Doutores · Helena monta a tabela de 2027** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
