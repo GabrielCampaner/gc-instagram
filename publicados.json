@@ -1690,5 +1690,21 @@
     "media_id": "18114263888624082",
     "permalink": "https://www.instagram.com/p/Dgqi_e7GIn8/",
     "publicado_em": "2026-12-07T22:53:18+0000"
+  },
+  "FS-49": {
+    "tentativas": 0,
+    "atrasado": true,
+    "erro": "passou 11 h do horário; não publiquei para não atropelar o calendário"
+  },
+  "ODM23": {
+    "tentativas": 0,
+    "atrasado": true,
+    "erro": "passou 11 h do horário; não publiquei para não atropelar o calendário"
+  },
+  "OD39": {
+    "tentativas": 1,
+    "media_id": "18134532476483572",
+    "permalink": "https://www.instagram.com/p/Dgs2PJHmfYZ/",
+    "publicado_em": "2026-12-08T20:19:57+0000"
   }
 }
