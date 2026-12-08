@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 08/12/2026, 18:43:58. 176 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 08/12/2026, 18:58:49. 180 posts agendados, 5 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -753,6 +753,7 @@ Gerada em 08/12/2026, 18:43:58. 176 posts agendados, 5 pendentes. Stories com en
 - **06h00 · FS-54 · Frase da semana: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (imagem)
 - **06h30 · L4-38 · Você fecha dezembro no azul e janeiro no cheque especial.** (imagem)
   - Stories: Enquete: "A sua clínica tem reserva para janeiro?" · Tem / Vai dar um jeito.
+- **07h00 · PR-07 · Reels · Palestra: em quanto tempo a sua clínica responde** (reels)
 - **12h30 · OD46 · Os Doutores · Carolina senta com o Gabriel: o modelo de negócio na ponta do lápis** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -763,6 +764,7 @@ Gerada em 08/12/2026, 18:43:58. 176 posts agendados, 5 pendentes. Stories com en
 ## quarta, 16/12
 
 - **06h00 · FST-11 · Frases da Semana · Story: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (story)
+- **07h00 · PR-08 · Reels · Palestra: IA mais barata e a entrega (Etyelle Alves)** (reels)
 - **12h30 · OD47 · Os Doutores · Marcelo: nove 'vou pensar' na semana. Nenhum voltou** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
@@ -771,12 +773,14 @@ Gerada em 08/12/2026, 18:43:58. 176 posts agendados, 5 pendentes. Stories com en
 ## quinta, 17/12
 
 - **06h00 · OD48 · Os Doutores · Frase: o preço dito baixinho** (imagem)
+- **07h00 · PR-09 · Reels · Palestra: por que a gente criou a IAra** (reels)
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 18/12
 
 - **06h00 · FST-12 · Frases da Semana · Story: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (story)
+- **07h00 · PR-10 · Reels · Palestra: duas horas por dia custam quanto** (reels)
 - **12h30 · OD49 · Os Doutores · Helena monta a tabela de 2027** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
