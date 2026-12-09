@@ -1,6 +1,13 @@
-2026-12-09T11:15:45Z · push · 48289175649
+2026-12-09T11:18:24Z · push · 48289717528
 Execução presa 47899723513 (na fila desde 2026-12-07T19:14:18Z): não consegui cancelar, HTTP 409.
-Publicado: FST-09 Frases da Semana · Story: Contratar rápido para apagar incêndio costuma acender o próximo  https://www.instagram.com/stories/gabrielcampaner/4048298958929672577
-Publicado: FS-50 Frase da semana: A equipe faz o que você confere. O resto ela faz quando dá  https://www.instagram.com/p/Dguco3mlhVj/
-Publicado: ODM24 Os Doutores · Frase de palco: quem já confiou em você  https://www.instagram.com/p/DgucqXhFr99/
-Publicado: PR-01 Reels · Palestra: o teste do celular  https://www.instagram.com/reel/DgucsWzhT9M/
+Ciclo religado: a próxima rodada sai em 10 minutos.
+Conta: @gabrielcampaner (MEDIA_CREATOR, id 29429052136706930)
+Cota de publicação: 5 de 50 nas últimas 24 h
+Últimos posts:
+  09/12/2026, 08:15  https://www.instagram.com/reel/DgucsWzhT9M/  Em toda palestra eu peço a mesma coisa: pega o celular e cha
+  09/12/2026, 08:14  https://www.instagram.com/p/DgucqXhFr99/  Antes de pagar por paciente novo, abre a lista de quem já co
+  09/12/2026, 08:14  https://www.instagram.com/p/Dguco3mlhVj/  A equipe faz o que você confere. O resto ela faz quando dá.
+  08/12/2026, 17:19  https://www.instagram.com/p/Dgs2PJHmfYZ/  Muita clínica acha que organizar número é comprar sistema. A
+  07/12/2026, 19:53  https://www.instagram.com/p/Dgqi_e7GIn8/  Reajuste de preço na clínica: avisar em dezembro evita a sur
+Calendário ATIVO: 177 agendados, 3 pendentes, 287 publicados.
+Mídia pública: 200 image/jpeg  https://raw.githubusercontent.com/GabrielCampaner/gc-instagram/main/midia/2026-10-12_esta-aqui/01.jpg
