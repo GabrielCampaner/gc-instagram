@@ -295,7 +295,27 @@ async function publicar() {
     if (falhas) process.exitCode = 1;   // o GitHub manda e-mail quando a execução falha
 }
 
+// Execução deste robô presa na fila do GitHub por mais de 30 min trava o ciclo de 10 minutos: o passo "Manter o ciclo"
+// vê alguém na fila e não dispara o próximo (aconteceu de 07 a 09/12/2026, e só o agendador do GitHub, que roda poucas
+// vezes, publicava). Cancela essas execuções antes de tudo, para o ciclo voltar no fim desta execução.
+async function destravarCiclo() {
+    const tk = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY, eu = Number(process.env.GITHUB_RUN_ID || 0);
+    if (!tk || !repo) return;
+    const h = { Authorization: "Bearer " + tk, Accept: "application/vnd.github+json", "User-Agent": "publicador-gc" };
+    const base = "https://api.github.com/repos/" + repo + "/actions";
+    try {
+        const j = await (await fetch(base + "/workflows/publicar.yml/runs?per_page=30", { headers: h })).json();
+        const presas = (j.workflow_runs || []).filter(r => r.id !== eu && ["queued", "waiting", "pending", "requested"].includes(r.status)
+            && Date.now() - new Date(r.created_at) > 30 * 60e3);
+        for (const r of presas) {
+            const res = await fetch(base + "/runs/" + r.id + "/cancel", { method: "POST", headers: h });
+            console.log("Execução presa " + r.id + " (na fila desde " + r.created_at + "): " + (res.ok ? "cancelada" : "não consegui cancelar, HTTP " + res.status) + ".");
+        }
+    } catch (e) { console.error("Não consegui conferir a fila do robô: " + e.message); }
+}
+
 (async () => {
+    await destravarCiclo();
     if (!TOKEN) {
         if (ACAO === "publicar") { console.log("Sem o segredo IG_TOKEN ainda. Nada a fazer."); return; }
         throw new Error("Falta o segredo IG_TOKEN (GitHub > Settings > Secrets and variables > Actions).");
