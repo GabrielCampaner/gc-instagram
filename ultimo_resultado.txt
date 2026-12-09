@@ -1,3 +1,6 @@
-2026-12-08T22:01:29Z · push · 48171393101
-Preparando PR-08 (reels, 1 mídia) sem publicar...
-OK: o Instagram aceitou as imagens e a legenda de PR-08 (container 18663464785001366). Nada foi publicado; o preparo expira sozinho em 24 h.
+2026-12-09T11:15:45Z · push · 48289175649
+Execução presa 47899723513 (na fila desde 2026-12-07T19:14:18Z): não consegui cancelar, HTTP 409.
+Publicado: FST-09 Frases da Semana · Story: Contratar rápido para apagar incêndio costuma acender o próximo  https://www.instagram.com/stories/gabrielcampaner/4048298958929672577
+Publicado: FS-50 Frase da semana: A equipe faz o que você confere. O resto ela faz quando dá  https://www.instagram.com/p/Dguco3mlhVj/
+Publicado: ODM24 Os Doutores · Frase de palco: quem já confiou em você  https://www.instagram.com/p/DgucqXhFr99/
+Publicado: PR-01 Reels · Palestra: o teste do celular  https://www.instagram.com/reel/DgucsWzhT9M/
