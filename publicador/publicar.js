@@ -308,8 +308,21 @@ async function destravarCiclo() {
         const presas = (j.workflow_runs || []).filter(r => r.id !== eu && ["queued", "waiting", "pending", "requested"].includes(r.status)
             && Date.now() - new Date(r.created_at) > 30 * 60e3);
         for (const r of presas) {
-            const res = await fetch(base + "/runs/" + r.id + "/cancel", { method: "POST", headers: h });
+            let res = await fetch(base + "/runs/" + r.id + "/cancel", { method: "POST", headers: h });
+            if (!res.ok) res = await fetch(base + "/runs/" + r.id + "/force-cancel", { method: "POST", headers: h });
             console.log("Execução presa " + r.id + " (na fila desde " + r.created_at + "): " + (res.ok ? "cancelada" : "não consegui cancelar, HTTP " + res.status) + ".");
+        }
+        // Se não há nenhuma execução viva na fila (as presas não contam), o próprio robô dispara o próximo ciclo. O passo
+        // "Manter o ciclo" do workflow vê essa nova na fila e não dispara outra, então segue um ciclo só.
+        const vivas = (j.workflow_runs || []).filter(r => r.id !== eu && ["queued", "waiting", "pending", "requested", "in_progress"].includes(r.status)
+            && !presas.some(p => p.id === r.id));
+        if (!vivas.length) {
+            const amb = await (await fetch("https://api.github.com/repos/" + repo + "/environments/intervalo", { headers: h })).json().catch(() => ({}));
+            const espera = Math.max(0, ...((amb.protection_rules || []).filter(x => x.type === "wait_timer").map(x => x.wait_timer)));
+            if (espera >= 5) {
+                const res = await fetch(base + "/workflows/publicar.yml/dispatches", { method: "POST", headers: { ...h, "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main", inputs: { acao: "ciclo" } }) });
+                console.log(res.ok ? "Ciclo religado: a próxima rodada sai em " + espera + " minutos." : "Não consegui religar o ciclo (HTTP " + res.status + ").");
+            }
         }
     } catch (e) { console.error("Não consegui conferir a fila do robô: " + e.message); }
 }
