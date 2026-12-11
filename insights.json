@@ -1,25 +1,127 @@
 {
-  "coletado_em": "2026-12-10T17:14:54.436Z",
+  "coletado_em": "2026-12-11T18:38:31.298Z",
   "conta": {
     "username": "gabrielcampaner",
-    "followers_count": 4675,
+    "followers_count": 4674,
     "follows_count": 380,
-    "media_count": 2006,
+    "media_count": 2012,
     "id": "29429052136706930"
   },
   "ultimos_7_dias": {
-    "reach": 7403,
-    "views": 16756,
-    "accounts_engaged": 83,
-    "total_interactions": 204,
-    "likes": 135,
-    "comments": 8,
-    "shares": 14,
+    "reach": 7402,
+    "views": 17567,
+    "accounts_engaged": 97,
+    "total_interactions": 251,
+    "likes": 161,
+    "comments": 16,
+    "shares": 19,
     "saves": 8,
     "follows_and_unfollows": null,
     "profile_links_taps": 0
   },
   "posts": [
+    {
+      "id": "18102675473114290",
+      "gc": null,
+      "quando": "2026-12-11T17:23:54+0000",
+      "tipo": "reels",
+      "link": "https://www.instagram.com/reel/Dg0QBIqR4P7/",
+      "inicio": "Tem gente que vende conversinha. Nós ENTREGAMOS RESULTADO. ",
+      "metricas": {
+        "reach": 65,
+        "views": 149,
+        "likes": 7,
+        "comments": 6,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 15
+      }
+    },
+    {
+      "id": "18122634830101568",
+      "gc": "OD42",
+      "quando": "2026-12-11T15:30:40+0000",
+      "tipo": "carousel_album",
+      "link": "https://www.instagram.com/p/Dg0DhDwoWgZ/",
+      "inicio": "Semana que vem começa a transição do fim da 6x1. E a clínica que abre sábado é a",
+      "metricas": {
+        "reach": 21,
+        "views": 67,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1
+      }
+    },
+    {
+      "id": "17966675607249619",
+      "gc": null,
+      "quando": "2026-12-11T15:27:12+0000",
+      "tipo": "reels",
+      "link": "https://www.instagram.com/reel/Dg0C_Q5xuQB/",
+      "inicio": "Venda é prospecção, autoridade e relacionamento.",
+      "metricas": {
+        "reach": 69,
+        "views": 132,
+        "likes": 7,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 9
+      }
+    },
+    {
+      "id": "18081812729459379",
+      "gc": "PR-03",
+      "quando": "2026-12-11T10:00:35+0000",
+      "tipo": "reels",
+      "link": "https://www.instagram.com/reel/DgzdtDVCfGO/",
+      "inicio": "Acabou o expediente e o WhatsApp da clínica continua chegando. Quem responde?",
+      "metricas": {
+        "reach": 52,
+        "views": 85,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 5
+      }
+    },
+    {
+      "id": "17980491231173374",
+      "gc": "FS-52",
+      "quando": "2026-12-11T09:00:22+0000",
+      "tipo": "image",
+      "link": "https://www.instagram.com/p/DgzW2Zclj8b/",
+      "inicio": "Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisa",
+      "metricas": {
+        "reach": 64,
+        "views": 135,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2
+      }
+    },
+    {
+      "id": "18121143656097901",
+      "gc": "L4-29",
+      "quando": "2026-12-11T01:27:47+0000",
+      "tipo": "carousel_album",
+      "link": "https://www.instagram.com/p/DgyjDlNFpjJ/",
+      "inicio": "Planejamento de clínica para 2027: se não cabe numa folha, ninguém segue.",
+      "metricas": {
+        "reach": 50,
+        "views": 134,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2
+      }
+    },
     {
       "id": "18045935162662056",
       "gc": "OD41",
@@ -28,13 +130,13 @@
       "link": "https://www.instagram.com/p/Dgxet0_EdyS/",
       "inicio": "Essa história é do lado de quem quase nunca aparece: a pessoa do comercial.",
       "metricas": {
-        "reach": 64,
-        "views": 150,
-        "likes": 1,
+        "reach": 224,
+        "views": 496,
+        "likes": 5,
         "comments": 0,
-        "shares": 0,
+        "shares": 1,
         "saved": 0,
-        "total_interactions": 2
+        "total_interactions": 7
       }
     },
     {
@@ -45,13 +147,13 @@
       "link": "https://www.instagram.com/reel/Dgw456tuVWQ/",
       "inicio": "Desde 2009 eu entro em clínicas. E uma dor aparece no começo de quase toda consu",
       "metricas": {
-        "reach": 73,
-        "views": 111,
-        "likes": 13,
+        "reach": 116,
+        "views": 163,
+        "likes": 16,
         "comments": 9,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 23
+        "total_interactions": 26
       }
     },
     {
@@ -62,13 +164,13 @@
       "link": "https://www.instagram.com/p/DgwyCGYFo75/",
       "inicio": "Contratar rápido para apagar incêndio costuma acender o próximo.",
       "metricas": {
-        "reach": 71,
-        "views": 126,
-        "likes": 2,
+        "reach": 95,
+        "views": 164,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 3
+        "total_interactions": 5
       }
     },
     {
@@ -79,8 +181,8 @@
       "link": "https://www.instagram.com/p/Dgu56p8muMI/",
       "inicio": "Na hora da compra, ninguém fala da agenda. O vendedor mostra a parcela, o colega",
       "metricas": {
-        "reach": 66,
-        "views": 195,
+        "reach": 70,
+        "views": 216,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -96,8 +198,8 @@
       "link": "https://www.instagram.com/reel/DgucsWzhT9M/",
       "inicio": "Em toda palestra eu peço a mesma coisa: pega o celular e chama uma clínica, como",
       "metricas": {
-        "reach": 125,
-        "views": 227,
+        "reach": 129,
+        "views": 235,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -113,8 +215,8 @@
       "link": "https://www.instagram.com/p/DgucqXhFr99/",
       "inicio": "Antes de pagar por paciente novo, abre a lista de quem já confiou em você e sumi",
       "metricas": {
-        "reach": 60,
-        "views": 112,
+        "reach": 63,
+        "views": 123,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -130,8 +232,8 @@
       "link": "https://www.instagram.com/p/Dguco3mlhVj/",
       "inicio": "A equipe faz o que você confere. O resto ela faz quando dá.",
       "metricas": {
-        "reach": 70,
-        "views": 143,
+        "reach": 75,
+        "views": 151,
         "likes": 5,
         "comments": 0,
         "shares": 0,
@@ -147,8 +249,8 @@
       "link": "https://www.instagram.com/p/Dgs2PJHmfYZ/",
       "inicio": "Muita clínica acha que organizar número é comprar sistema. A Dra. Paula achava i",
       "metricas": {
-        "reach": 72,
-        "views": 198,
+        "reach": 76,
+        "views": 209,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -164,8 +266,8 @@
       "link": "https://www.instagram.com/p/Dgqi_e7GIn8/",
       "inicio": "Reajuste de preço na clínica: avisar em dezembro evita a surpresa no balcão em j",
       "metricas": {
-        "reach": 72,
-        "views": 210,
+        "reach": 73,
+        "views": 215,
         "likes": 2,
         "comments": 0,
         "shares": 1,
@@ -181,8 +283,8 @@
       "link": "https://www.instagram.com/p/DgpwU_XlceE/",
       "inicio": "A Dra. Débora não precisava vender mais. Precisava saber quanto sobra de cada ve",
       "metricas": {
-        "reach": 98,
-        "views": 244,
+        "reach": 101,
+        "views": 247,
         "likes": 1,
         "comments": 0,
         "shares": 1,
@@ -198,8 +300,8 @@
       "link": "https://www.instagram.com/p/DgpHFQDG5Dv/",
       "inicio": "Reajuste do valor da consulta: o aluguel, o salário e o material sobem todo ano.",
       "metricas": {
-        "reach": 136,
-        "views": 242,
+        "reach": 140,
+        "views": 250,
         "likes": 5,
         "comments": 0,
         "shares": 0,
@@ -215,8 +317,8 @@
       "link": "https://www.instagram.com/p/DgpDpm4lmZ9/",
       "inicio": "O ano que vem se decide nas três semanas que ainda sobram deste.",
       "metricas": {
-        "reach": 130,
-        "views": 233,
+        "reach": 131,
+        "views": 236,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -249,8 +351,8 @@
       "link": "https://www.instagram.com/p/DgmiSXDIWMY/",
       "inicio": "Planejamento da clínica para 2027: a viagem da família tem data, orçamento e rot",
       "metricas": {
-        "reach": 68,
-        "views": 113,
+        "reach": 69,
+        "views": 114,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -266,8 +368,8 @@
       "link": "https://www.instagram.com/p/Dgme2qhHOLR/",
       "inicio": "Dezembro cansa quem passou o ano inteiro fazendo o trabalho de três pessoas.",
       "metricas": {
-        "reach": 91,
-        "views": 159,
+        "reach": 92,
+        "views": 160,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -300,8 +402,8 @@
       "link": "https://www.instagram.com/p/Dgkmu1YlIiH/",
       "inicio": "O Dr. Fernando jurava que o problema era o mercado. \"Ninguém quer trabalhar.\" Qu",
       "metricas": {
-        "reach": 148,
-        "views": 366,
+        "reach": 149,
+        "views": 368,
         "likes": 4,
         "comments": 0,
         "shares": 1,
@@ -317,8 +419,8 @@
       "link": "https://www.instagram.com/p/Dgj9fhaG0Xu/",
       "inicio": "Dono de clínica sem férias: se toda decisão passa por você, a clínica para quand",
       "metricas": {
-        "reach": 88,
-        "views": 177,
+        "reach": 90,
+        "views": 179,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -334,8 +436,8 @@
       "link": "https://www.instagram.com/p/Dgj6DwElqcZ/",
       "inicio": "Toda vez que você responde paciente às 23h, você ensina que pode.",
       "metricas": {
-        "reach": 149,
-        "views": 312,
+        "reach": 151,
+        "views": 314,
         "likes": 2,
         "comments": 0,
         "shares": 1,
@@ -351,8 +453,8 @@
       "link": "https://www.instagram.com/p/DgintpvoFjO/",
       "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco pra passar o último paciente d",
       "metricas": {
-        "reach": 204,
-        "views": 464,
+        "reach": 216,
+        "views": 491,
         "likes": 5,
         "comments": 0,
         "shares": 0,
@@ -368,8 +470,8 @@
       "link": "https://www.instagram.com/p/DgidasMmitX/",
       "inicio": "Meta para clínica em 2027: GPS sem destino não recalcula rota.",
       "metricas": {
-        "reach": 56,
-        "views": 138,
+        "reach": 57,
+        "views": 139,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -386,7 +488,7 @@
       "inicio": "A Dra. Bia estuda mais do que qualquer personagem dessa série. Quatro imersões e",
       "metricas": {
         "reach": 80,
-        "views": 210,
+        "views": 211,
         "likes": 3,
         "comments": 0,
         "shares": 2,
@@ -402,8 +504,8 @@
       "link": "https://www.instagram.com/p/DghYsorlipB/",
       "inicio": "Teu paciente não sabe avaliar a tua técnica. Ele avalia se alguém chamou pelo no",
       "metricas": {
-        "reach": 87,
-        "views": 149,
+        "reach": 88,
+        "views": 152,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -436,8 +538,8 @@
       "link": "https://www.instagram.com/p/DggC7KTD0r6/",
       "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco pra montar a escala de dezembr",
       "metricas": {
-        "reach": 166,
-        "views": 375,
+        "reach": 167,
+        "views": 379,
         "likes": 4,
         "comments": 2,
         "shares": 0,
@@ -453,8 +555,8 @@
       "link": "https://www.instagram.com/p/Dgf4olFiapF/",
       "inicio": "Recesso de fim de ano na clínica: o paciente não some, ele procura quem responde",
       "metricas": {
-        "reach": 65,
-        "views": 162,
+        "reach": 66,
+        "views": 166,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -470,8 +572,8 @@
       "link": "https://www.instagram.com/p/DgeweInm12W/",
       "inicio": "Toda clínica tem uma lista de paciente que \"sumiu\". Quem fez avaliação e não vol",
       "metricas": {
-        "reach": 85,
-        "views": 148,
+        "reach": 88,
+        "views": 155,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -487,8 +589,8 @@
       "link": "https://www.instagram.com/reel/DgdvuEWpd-U/",
       "inicio": "Salva esse vídeo para você ja entender como fazer isso na tua clínica. ",
       "metricas": {
-        "reach": 239,
-        "views": 469,
+        "reach": 242,
+        "views": 475,
         "likes": 10,
         "comments": 0,
         "shares": 0,
@@ -504,8 +606,8 @@
       "link": "https://www.instagram.com/p/DgdeH4_D2mq/",
       "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco pra encontrar a paciente no co",
       "metricas": {
-        "reach": 103,
-        "views": 272,
+        "reach": 105,
+        "views": 274,
         "likes": 3,
         "comments": 0,
         "shares": 1,
@@ -521,8 +623,8 @@
       "link": "https://www.instagram.com/reel/DgdaSrdpMuH/",
       "inicio": "Quem tem medo de IA vive no passado e tem prejuízo. ",
       "metricas": {
-        "reach": 162,
-        "views": 228,
+        "reach": 165,
+        "views": 231,
         "likes": 12,
         "comments": 0,
         "shares": 1,
@@ -555,8 +657,8 @@
       "link": "https://www.instagram.com/p/Dgc4XBioH-Y/",
       "inicio": "Seis e meia da manhã e o WhatsApp da clínica já tá cheio. Você responde da cama,",
       "metricas": {
-        "reach": 111,
-        "views": 252,
+        "reach": 112,
+        "views": 254,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -572,8 +674,8 @@
       "link": "https://www.instagram.com/p/DgcPG3BlV6z/",
       "inicio": "Todo mundo trata dezembro como o fim. Na clínica, ele decide como o ano começa: ",
       "metricas": {
-        "reach": 51,
-        "views": 107,
+        "reach": 53,
+        "views": 109,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -606,8 +708,8 @@
       "link": "https://www.instagram.com/p/Dga5V0jo5H9/",
       "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco pra ouvir a melhor da equipe à",
       "metricas": {
-        "reach": 71,
-        "views": 181,
+        "reach": 72,
+        "views": 183,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -657,8 +759,8 @@
       "link": "https://www.instagram.com/reel/DgaBXDlRaO5/",
       "inicio": "R$ 100 mil em apenas 12 dias de campanha. ",
       "metricas": {
-        "reach": 135,
-        "views": 236,
+        "reach": 136,
+        "views": 237,
         "likes": 9,
         "comments": 1,
         "shares": 0,
@@ -674,8 +776,8 @@
       "link": "https://www.instagram.com/p/DgZqUBmG3FX/",
       "inicio": "Agenda de janeiro vazia não é sazonalidade. É o mês que ninguém agendou em dezem",
       "metricas": {
-        "reach": 64,
-        "views": 93,
+        "reach": 65,
+        "views": 94,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -708,8 +810,8 @@
       "link": "https://www.instagram.com/p/DgYUijlgZKw/",
       "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco no dia 30 de novembro: hoje ve",
       "metricas": {
-        "reach": 131,
-        "views": 329,
+        "reach": 132,
+        "views": 333,
         "likes": 4,
         "comments": 0,
         "shares": 1,
@@ -765,108 +867,6 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 2
-      }
-    },
-    {
-      "id": "18124074025949781",
-      "gc": "ODM20",
-      "quando": "2026-11-30T09:30:12+0000",
-      "tipo": "image",
-      "link": "https://www.instagram.com/p/DgXFhKEnGn4/",
-      "inicio": "A agenda andou, teve movimento, e mesmo assim você não sabe quanto sobrou. Achar",
-      "metricas": {
-        "reach": 88,
-        "views": 149,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 4
-      }
-    },
-    {
-      "id": "18135544723779897",
-      "gc": "FS-08",
-      "quando": "2026-11-30T09:00:12+0000",
-      "tipo": "image",
-      "link": "https://www.instagram.com/p/DgXCFcsm3HH/",
-      "inicio": "Hoje o mês fecha. Você sabe quanto entrou ou vai descobrir pelo extrato?",
-      "metricas": {
-        "reach": 60,
-        "views": 85,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1
-      }
-    },
-    {
-      "id": "18215963890362537",
-      "gc": "ODJ13",
-      "quando": "2026-11-29T21:00:40+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/DgVvvd9mfMD/",
-      "inicio": "Eu não sou médico, mas hoje eu vesti o teu jaleco pra pedir uma mudança simples ",
-      "metricas": {
-        "reach": 104,
-        "views": 219,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1
-      }
-    },
-    {
-      "id": "18172553971468846",
-      "gc": "ODD42",
-      "quando": "2026-11-29T19:30:32+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/DgVlb4jH4Y5/",
-      "inicio": "Pode cobrar retorno de consulta? E o prazo de 30 dias, de onde veio?",
-      "metricas": {
-        "reach": 108,
-        "views": 271,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 2
-      }
-    },
-    {
-      "id": "17924260422457243",
-      "gc": "OD29",
-      "quando": "2026-11-29T15:30:34+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/DgVJ9tRm_0Z/",
-      "inicio": "A Dra. Lúcia é a pessoa mais educada que você vai conhecer nessa série. Ela não ",
-      "metricas": {
-        "reach": 50,
-        "views": 117,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1
-      }
-    },
-    {
-      "id": "18154841269502032",
-      "gc": "ODD21",
-      "quando": "2026-11-29T12:00:33+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/DgUx8GKkZ12/",
-      "inicio": "Quando cada pessoa da clínica passa um preço, o paciente entende que o preço é n",
-      "metricas": {
-        "reach": 112,
-        "views": 252,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
         "total_interactions": 2
       }
     }
