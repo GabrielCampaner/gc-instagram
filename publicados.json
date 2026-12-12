@@ -1697,9 +1697,11 @@
     "erro": "passou 11 h do horário; não publiquei para não atropelar o calendário"
   },
   "ODM23": {
-    "tentativas": 0,
+    "tentativas": 1,
     "atrasado": true,
-    "erro": "passou 11 h do horário; não publiquei para não atropelar o calendário"
+    "media_id": "18108652760380006",
+    "permalink": "https://www.instagram.com/p/Dg1_DrPEZhC/",
+    "publicado_em": "2026-12-12T09:30:12+0000"
   },
   "OD39": {
     "tentativas": 1,
