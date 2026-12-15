@@ -1882,5 +1882,9 @@
     "media_id": "18133829516486511",
     "permalink": "https://www.instagram.com/reel/Dg9w4zAqM4m/",
     "publicado_em": "2026-12-15T10:00:54+0000"
+  },
+  "OD46": {
+    "tentativas": 1,
+    "erro": "Instagram 400 em /me/media_publish: Media ID is not available (The media is not ready for publishing, please wait for a moment)"
   }
 }
