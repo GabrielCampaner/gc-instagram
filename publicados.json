@@ -1692,9 +1692,11 @@
     "publicado_em": "2026-12-07T22:53:18+0000"
   },
   "FS-49": {
-    "tentativas": 0,
+    "tentativas": 1,
     "atrasado": true,
-    "erro": "passou 11 h do horário; não publiquei para não atropelar o calendário"
+    "media_id": "17920834323268932",
+    "permalink": "https://www.instagram.com/p/DhH9MCVFoT9/",
+    "publicado_em": "2026-12-19T09:00:12+0000"
   },
   "ODM23": {
     "tentativas": 1,
