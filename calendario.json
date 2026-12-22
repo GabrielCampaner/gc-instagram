@@ -7242,6 +7242,23 @@
       "fixo": true
     },
     {
+      "id": "PB-02",
+      "titulo": "Reels · O golpe do exame falso",
+      "quando": "2026-12-23T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "O paciente recebe uma mensagem dizendo que o exame dele está marcado para tal dia, em outra clínica. Alguns percebem. Muitos caem.\n\nNeste caso, ele encaminhou a mensagem para a clínica de verdade. A IAra leu, conferiu a agenda, confirmou a data certa e avisou que aquilo podia ser um golpe.\n\nSe a sua clínica demora para responder, quem responde primeiro pode ser o golpista.\n\nManda para a sua recepção ficar atenta.\n\n#gestaodeclinicas #golpe #atendimento",
+      "midias": [
+        "midia/2026-12-23_pb-02/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2026-12-23_pb-02/capa.jpg"
+    },
+    {
       "id": "FS-56",
       "titulo": "Frase da semana: Hoje a clínica pode esperar. Quem está na sua mesa, não",
       "quando": "2026-12-24T06:00:00-03:00",
@@ -7279,6 +7296,23 @@
       ],
       "origem": "2026-12-24_od52",
       "fixo": true
+    },
+    {
+      "id": "PB-03",
+      "titulo": "Reels · Tem paciente mandando flores para a IAra",
+      "quando": "2026-12-24T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Num domingo, uma senhora mandou flores no WhatsApp de uma clínica de otorrino. A IAra respondeu, perguntou se estava tudo bem e desejou um ótimo domingo.\n\nEla só queria mandar um bom dia. E alguém respondeu.\n\nPaciente quer atenção. Quando a conversa sai do comum, a clínica é avisada e decide o que fazer.\n\nMarca aqui quem precisa ver essa história.\n\n#gestaodeclinicas #atendimento #acolhimento",
+      "midias": [
+        "midia/2026-12-24_pb-03/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2026-12-24_pb-03/capa.jpg"
     },
     {
       "id": "FST-14",
@@ -7540,6 +7574,23 @@
       "fixo": true
     },
     {
+      "id": "PB-10",
+      "titulo": "Reels · Você sabe a miligrama do Botox. E os números da clínica?",
+      "quando": "2026-12-31T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Você sabe a miligrama do Botox e a dose da anestesia. Tudo isso está na ponta da língua.\n\nAgora me responde: quantos pacientes entraram em contato com a sua clínica esta semana? Quantos marcaram? Quantos ficaram sem resposta?\n\nQuem não sabe esses números perde dinheiro e nem percebe.\n\nÚltimo dia do ano: escreve aqui qual número você vai acompanhar em 2027.\n\n#gestaodeclinicas #indicadores #gestao",
+      "midias": [
+        "midia/2026-12-31_pb-10/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2026-12-31_pb-10/capa.jpg"
+    },
+    {
       "id": "FST-16",
       "titulo": "Frases da Semana · Story: Feliz 2027. Que este ano tenha menos incêndio e mais decisão tomada com calma",
       "quando": "2027-01-01T06:00:00-03:00",
@@ -7582,6 +7633,23 @@
       "fixo": true
     },
     {
+      "id": "PB-11",
+      "titulo": "Reels · 27 dias em Israel e a ideia que virou a IAra",
+      "quando": "2027-01-01T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Passei 27 dias em Israel conhecendo hospitais por dentro. Mas o que mais me marcou foi um dia inteiro num fundo que investe e acolhe startups só da área da saúde.\n\nVoltei em fevereiro de 2023 com uma certeza: a inteligência artificial precisava entrar no meu trabalho. Eu chegava a ter 10 pessoas auditando as mensagens das clínicas, e mesmo assim não dava para acompanhar 24 horas.\n\nFoi daí que nasceu a IAra.\n\nQual ideia você quer tirar do papel em 2027? Escreve aqui.\n\n#gestaodeclinicas #inteligenciaartificial #saude",
+      "midias": [
+        "midia/2027-01-01_pb-11/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2027-01-01_pb-11/capa.jpg"
+    },
+    {
       "id": "FS-17",
       "titulo": "Frase da semana: O ano novo não muda a clínica. Quem muda é você, na segunda-feira",
       "quando": "2027-01-02T06:00:00-03:00",
@@ -7621,6 +7689,23 @@
       ],
       "origem": "2027-01-02_od65",
       "fixo": true
+    },
+    {
+      "id": "PB-12",
+      "titulo": "Reels · Os novinhos estão tomando a minha agenda",
+      "quando": "2027-01-02T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "\"Eu tenho mais experiência.\" Eu acredito. Mas quem começou depois de você já está com a agenda mais cheia.\n\nA diferença muitas vezes está na rapidez da resposta, no acolhimento e em acompanhar a jornada do paciente: de onde ele veio, quando volta e por que não fechou.\n\nExperiência traz confiança. Atendimento rápido traz o paciente até ela.\n\nManda para o colega que vive reclamando da concorrência.\n\n#gestaodeclinicas #crm #agendacheia",
+      "midias": [
+        "midia/2027-01-02_pb-12/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2027-01-02_pb-12/capa.jpg"
     },
     {
       "id": "OD66",
