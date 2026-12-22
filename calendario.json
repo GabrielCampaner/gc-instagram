@@ -7192,6 +7192,23 @@
       "fixo": true
     },
     {
+      "id": "PB-01",
+      "titulo": "Reels · 300 cirurgias por ano e ainda responde paciente à noite",
+      "quando": "2026-12-22T19:00:00-03:00",
+      "tipo": "reels",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Um cliente meu, neurocirurgião, opera mais de 300 vezes por ano. E às 9h40 da noite ele desligou a nossa mentoria porque ainda tinha que responder os pacientes do dia seguinte.\n\nPrecisa levar o exame? Posso fazer o exame depois da consulta? São perguntas simples, que tomam a noite de quem já trabalhou o dia inteiro.\n\nEssa resposta não precisa sair do seu celular. Uma funcionária digital dá essas orientações e deixa a sua noite livre.\n\nVocê também responde paciente à noite? Me conta nos comentários.\n\n#gestaodeclinicas #atendimento #medicos",
+      "midias": [
+        "midia/2026-12-22_pb-01/reels.mp4"
+      ],
+      "origem": "palestras-25-11-e-09-12",
+      "fixo": true,
+      "capa": "midia/2026-12-22_pb-01/capa.jpg"
+    },
+    {
       "id": "OD54",
       "titulo": "Os Doutores · Frase: descanso também é gestão",
       "quando": "2026-12-23T06:00:00-03:00",
