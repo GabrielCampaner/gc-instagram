@@ -2005,5 +2005,9 @@
     "media_id": "18133376230859054",
     "permalink": "https://www.instagram.com/reel/DhTpo45u55A/",
     "publicado_em": "2026-12-23T22:01:10+0000"
+  },
+  "FS-56": {
+    "tentativas": 1,
+    "erro": "Instagram 400 em /me/media_publish: Media ID is not available (The media is not ready for publishing, please wait for a moment)"
   }
 }
