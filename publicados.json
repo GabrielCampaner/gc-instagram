@@ -2007,7 +2007,10 @@
     "publicado_em": "2026-12-23T22:01:10+0000"
   },
   "FS-56": {
-    "tentativas": 1,
-    "erro": "Instagram 400 em /me/media_publish: Media ID is not available (The media is not ready for publishing, please wait for a moment)"
+    "tentativas": 2,
+    "media_id": "18146017816624648",
+    "permalink": "https://www.instagram.com/p/DhU1jATllUO/",
+    "publicado_em": "2026-12-24T09:03:33+0000",
+    "obs": "já estava no feed"
   }
 }
