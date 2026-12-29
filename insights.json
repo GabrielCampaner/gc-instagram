@@ -1,25 +1,76 @@
 {
-  "coletado_em": "2026-12-28T10:19:41.689Z",
+  "coletado_em": "2026-12-29T09:59:34.550Z",
   "conta": {
     "username": "gabrielcampaner",
-    "followers_count": 4672,
+    "followers_count": 4670,
     "follows_count": 382,
-    "media_count": 2061,
+    "media_count": 2064,
     "id": "29429052136706930"
   },
   "ultimos_7_dias": {
-    "reach": 1251,
-    "views": 7305,
+    "reach": 1220,
+    "views": 7419,
     "accounts_engaged": 58,
-    "total_interactions": 146,
+    "total_interactions": 143,
     "likes": 114,
-    "comments": 8,
-    "shares": 6,
+    "comments": 5,
+    "shares": 5,
     "saves": 1,
     "follows_and_unfollows": null,
     "profile_links_taps": 0
   },
   "posts": [
+    {
+      "id": "18003264237052473",
+      "gc": "FS-57",
+      "quando": "2026-12-29T09:01:10+0000",
+      "tipo": "image",
+      "link": "https://www.instagram.com/p/DhhtPwrEc9P/",
+      "inicio": "Meta sem dono vira desejo de ano novo.",
+      "metricas": {
+        "reach": 15,
+        "views": 36,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0
+      }
+    },
+    {
+      "id": "17971927256983895",
+      "gc": "PB-07",
+      "quando": "2026-12-28T22:01:29+0000",
+      "tipo": "reels",
+      "link": "https://www.instagram.com/reel/DhghshfvdWj/",
+      "inicio": "Feriado prolongado, clínica fechada. Como ficou o WhatsApp na segunda-feira?",
+      "metricas": {
+        "reach": 30,
+        "views": 41,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 5
+      }
+    },
+    {
+      "id": "17934579282181843",
+      "gc": "OD57",
+      "quando": "2026-12-28T15:30:41+0000",
+      "tipo": "carousel_album",
+      "link": "https://www.instagram.com/p/Dhf1B2NFUsE/",
+      "inicio": "Fim de ano é quando todo mundo faz balanço. E quase todo dono de clínica faz o b",
+      "metricas": {
+        "reach": 133,
+        "views": 270,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3
+      }
+    },
     {
       "id": "17926095780241120",
       "gc": "FS-16",
@@ -28,8 +79,8 @@
       "link": "https://www.instagram.com/p/DhfIV4FG9Sc/",
       "inicio": "Última segunda do ano: quem da sua equipe você contrataria de novo hoje?",
       "metricas": {
-        "reach": 22,
-        "views": 44,
+        "reach": 77,
+        "views": 133,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -45,8 +96,8 @@
       "link": "https://www.instagram.com/reel/Dhd80jUP13O/",
       "inicio": "Quanto custa a pessoa que falou com a sua clínica e não foi respondida?",
       "metricas": {
-        "reach": 54,
-        "views": 73,
+        "reach": 67,
+        "views": 93,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -62,8 +113,8 @@
       "link": "https://www.instagram.com/p/DhdQPYVlqUL/",
       "inicio": "O Dr. Thiago fez a coisa mais corajosa da carreira: saiu do emprego seguro pra a",
       "metricas": {
-        "reach": 128,
-        "views": 299,
+        "reach": 149,
+        "views": 353,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -79,8 +130,8 @@
       "link": "https://www.instagram.com/p/DhcjjDUFvJV/",
       "inicio": "Antes de escrever metas para 2027, escreva o que você não quer repetir de 2026.",
       "metricas": {
-        "reach": 107,
-        "views": 191,
+        "reach": 119,
+        "views": 211,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -96,8 +147,8 @@
       "link": "https://www.instagram.com/reel/DhbYBY_scQ-/",
       "inicio": "Uma clínica montada com 1 milhão e 200 mil de investimento, anunciada no Instagr",
       "metricas": {
-        "reach": 135,
-        "views": 175,
+        "reach": 136,
+        "views": 177,
         "likes": 7,
         "comments": 0,
         "shares": 0,
@@ -113,8 +164,8 @@
       "link": "https://www.instagram.com/p/DharbonlrUo/",
       "inicio": "Natal é a época em que todo mundo tem opinião sobre a tua clínica, né? O cunhado",
       "metricas": {
-        "reach": 108,
-        "views": 323,
+        "reach": 114,
+        "views": 339,
         "likes": 2,
         "comments": 2,
         "shares": 0,
@@ -130,8 +181,8 @@
       "link": "https://www.instagram.com/reel/DhYzVArPsl9/",
       "inicio": "Numa clínica de reabilitação infantil que é nossa cliente, 23% das conversas che",
       "metricas": {
-        "reach": 157,
-        "views": 194,
+        "reach": 158,
+        "views": 196,
         "likes": 7,
         "comments": 0,
         "shares": 0,
@@ -147,8 +198,8 @@
       "link": "https://www.instagram.com/p/DhYGoi2lRP0/",
       "inicio": "Hoje tem gente trabalhando pra que o teu Natal seja tranquilo. No pronto atendim",
       "metricas": {
-        "reach": 100,
-        "views": 263,
+        "reach": 102,
+        "views": 269,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -164,8 +215,8 @@
       "link": "https://www.instagram.com/reel/DhWOiB8xCaQ/",
       "inicio": "Num domingo, uma senhora mandou flores no WhatsApp de uma clínica de otorrino. A",
       "metricas": {
-        "reach": 93,
-        "views": 114,
+        "reach": 96,
+        "views": 119,
         "likes": 6,
         "comments": 0,
         "shares": 0,
@@ -181,8 +232,8 @@
       "link": "https://www.instagram.com/p/DhVh1svkUUG/",
       "inicio": "Véspera de Natal é o dia em que a clínica fecha e o WhatsApp continua aberto. O ",
       "metricas": {
-        "reach": 340,
-        "views": 894,
+        "reach": 341,
+        "views": 897,
         "likes": 14,
         "comments": 2,
         "shares": 0,
@@ -198,8 +249,8 @@
       "link": "https://www.instagram.com/p/DhU1jATllUO/",
       "inicio": "Hoje a clínica pode esperar. Quem está na sua mesa, não.",
       "metricas": {
-        "reach": 147,
-        "views": 256,
+        "reach": 158,
+        "views": 274,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -215,8 +266,8 @@
       "link": "https://www.instagram.com/reel/DhTpo45u55A/",
       "inicio": "O paciente recebe uma mensagem dizendo que o exame dele está marcado para tal di",
       "metricas": {
-        "reach": 93,
-        "views": 126,
+        "reach": 94,
+        "views": 131,
         "likes": 7,
         "comments": 0,
         "shares": 0,
@@ -232,8 +283,8 @@
       "link": "https://www.instagram.com/p/DhSQXhkEVPv/",
       "inicio": "Semana entre o Natal e o Ano-Novo é o melhor teste que existe pra uma clínica. S",
       "metricas": {
-        "reach": 156,
-        "views": 266,
+        "reach": 157,
+        "views": 267,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -266,8 +317,8 @@
       "link": "https://www.instagram.com/p/DhQYRe9kaEM/",
       "inicio": "A Dra. Lívia é boa médica e virou juíza de briga. Mentoria de crescimento não en",
       "metricas": {
-        "reach": 146,
-        "views": 375,
+        "reach": 149,
+        "views": 378,
         "likes": 8,
         "comments": 3,
         "shares": 0,
@@ -283,8 +334,8 @@
       "link": "https://www.instagram.com/p/DhPrklulZzR/",
       "inicio": "Deixe por escrito quem resolve o quê até janeiro. Assim o seu Natal é seu.",
       "metricas": {
-        "reach": 119,
-        "views": 221,
+        "reach": 120,
+        "views": 225,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -300,8 +351,8 @@
       "link": "https://www.instagram.com/p/DhNzc3kmzJL/",
       "inicio": "Tem dono de clínica que não lembra a última vez que almoçou num domingo sem olha",
       "metricas": {
-        "reach": 108,
-        "views": 258,
+        "reach": 112,
+        "views": 270,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -317,8 +368,8 @@
       "link": "https://www.instagram.com/p/DhNGxuFlf7p/",
       "inicio": "Última segunda antes do Natal: agradeça à sua equipe pelo nome, não pelo grupo.",
       "metricas": {
-        "reach": 169,
-        "views": 259,
+        "reach": 175,
+        "views": 262,
         "likes": 7,
         "comments": 0,
         "shares": 0,
@@ -352,7 +403,7 @@
       "inicio": "Neste Natal, desligue o celular da clínica. Se nada parar, você fez um bom ano.",
       "metricas": {
         "reach": 275,
-        "views": 498,
+        "views": 499,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -368,7 +419,7 @@
       "link": "https://www.instagram.com/p/DhIp42AEVqn/",
       "inicio": "Tem coisa que o doutor mais experiente sabe melhor do que qualquer curso: pacien",
       "metricas": {
-        "reach": 114,
+        "reach": 115,
         "views": 323,
         "likes": 0,
         "comments": 0,
@@ -385,8 +436,8 @@
       "link": "https://www.instagram.com/p/DhH9MCVFoT9/",
       "inicio": "Planilha que ninguém abre é só um arquivo bonito.",
       "metricas": {
-        "reach": 94,
-        "views": 161,
+        "reach": 95,
+        "views": 162,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -436,8 +487,8 @@
       "link": "https://www.instagram.com/reel/DhDXyTAMuna/",
       "inicio": "Para nós é muito gratificante premiar a trajetória dos nossos clientes com esse ",
       "metricas": {
-        "reach": 599,
-        "views": 1034,
+        "reach": 600,
+        "views": 1038,
         "likes": 84,
         "comments": 39,
         "shares": 1,
@@ -487,7 +538,7 @@
       "link": "https://www.instagram.com/p/DhA7fE-nK9A/",
       "inicio": "O Dr. Marcelo tem medo de parecer vendedor, tá? E por isso deixa a decisão mais ",
       "metricas": {
-        "reach": 107,
+        "reach": 108,
         "views": 277,
         "likes": 2,
         "comments": 0,
@@ -817,57 +868,6 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1
-      }
-    },
-    {
-      "id": "18121963178018483",
-      "gc": "L4-31",
-      "quando": "2026-12-11T21:30:33+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/Dg0ss3qCVsY/",
-      "inicio": "Médico pode cobrar taxa de falta? Para o CFM, cobrar consulta não realizada é in",
-      "metricas": {
-        "reach": 69,
-        "views": 216,
-        "likes": 1,
-        "comments": 0,
-        "shares": 1,
-        "saved": 0,
-        "total_interactions": 3
-      }
-    },
-    {
-      "id": "18102675473114290",
-      "gc": null,
-      "quando": "2026-12-11T17:23:54+0000",
-      "tipo": "reels",
-      "link": "https://www.instagram.com/reel/Dg0QBIqR4P7/",
-      "inicio": "Tem gente que vende conversinha. Nós ENTREGAMOS RESULTADO. ",
-      "metricas": {
-        "reach": 343,
-        "views": 579,
-        "likes": 16,
-        "comments": 15,
-        "shares": 1,
-        "saved": 1,
-        "total_interactions": 35
-      }
-    },
-    {
-      "id": "18122634830101568",
-      "gc": "OD42",
-      "quando": "2026-12-11T15:30:40+0000",
-      "tipo": "carousel_album",
-      "link": "https://www.instagram.com/p/Dg0DhDwoWgZ/",
-      "inicio": "Semana que vem começa a transição do fim da 6x1. E a clínica que abre sábado é a",
-      "metricas": {
-        "reach": 57,
-        "views": 185,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 2
       }
     }
   ]
