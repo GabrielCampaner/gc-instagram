@@ -1,3 +1,4 @@
-2026-12-30T21:00:57Z · push · 52838462290
-Preparando CR-03 (carrossel, 7 mídias) sem publicar...
-OK: o Instagram aceitou as imagens e a legenda de CR-03 (container 18674013727001366). Nada foi publicado; o preparo expira sozinho em 24 h.
+2026-12-30T21:04:28Z · push · 52839097508
+Ciclo religado: a próxima rodada sai em 10 minutos.
+Preparando CR-03-S (story, 1 mídia) sem publicar...
+OK: o Instagram aceitou as imagens e a legenda de CR-03-S (container 18674014249001366). Nada foi publicado; o preparo expira sozinho em 24 h.
