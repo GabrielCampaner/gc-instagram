@@ -1,13 +1,3 @@
-2026-12-09T11:18:24Z · push · 48289717528
-Execução presa 47899723513 (na fila desde 2026-12-07T19:14:18Z): não consegui cancelar, HTTP 409.
-Ciclo religado: a próxima rodada sai em 10 minutos.
-Conta: @gabrielcampaner (MEDIA_CREATOR, id 29429052136706930)
-Cota de publicação: 5 de 50 nas últimas 24 h
-Últimos posts:
-  09/12/2026, 08:15  https://www.instagram.com/reel/DgucsWzhT9M/  Em toda palestra eu peço a mesma coisa: pega o celular e cha
-  09/12/2026, 08:14  https://www.instagram.com/p/DgucqXhFr99/  Antes de pagar por paciente novo, abre a lista de quem já co
-  09/12/2026, 08:14  https://www.instagram.com/p/Dguco3mlhVj/  A equipe faz o que você confere. O resto ela faz quando dá.
-  08/12/2026, 17:19  https://www.instagram.com/p/Dgs2PJHmfYZ/  Muita clínica acha que organizar número é comprar sistema. A
-  07/12/2026, 19:53  https://www.instagram.com/p/Dgqi_e7GIn8/  Reajuste de preço na clínica: avisar em dezembro evita a sur
-Calendário ATIVO: 177 agendados, 3 pendentes, 287 publicados.
-Mídia pública: 200 image/jpeg  https://raw.githubusercontent.com/GabrielCampaner/gc-instagram/main/midia/2026-10-12_esta-aqui/01.jpg
+2026-12-30T21:00:57Z · push · 52838462290
+Preparando CR-03 (carrossel, 7 mídias) sem publicar...
+OK: o Instagram aceitou as imagens e a legenda de CR-03 (container 18674013727001366). Nada foi publicado; o preparo expira sozinho em 24 h.
