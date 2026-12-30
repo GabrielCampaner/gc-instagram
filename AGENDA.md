@@ -1,6 +1,6 @@
 # Agenda do Instagram da GC
 
-Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
+Gerada em 30/12/2026, 17:56:55. 144 posts agendados, 3 pendentes. Stories com enquete e caixinha são feitos à mão, no dia do post.
 
 
 ## terça, 20/10
@@ -685,199 +685,212 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 
 ## quarta, 09/12
 
-- **06h00 · FST-09 · Frases da Semana · Story: Contratar rápido para apagar incêndio costuma acender o próximo** (story)
-- **06h00 · FS-50 · Frase da semana: A equipe faz o que você confere. O resto ela faz quando dá** (imagem)
-- **06h30 · ODM24 · Os Doutores · Frase de palco: quem já confiou em você** (imagem)
-- **07h00 · PR-01 · Reels · Palestra: o teste do celular** (reels)
-- **12h30 · OD40 · Os Doutores · Marina senta com o Gabriel: quantas sessões pagam a máquina** (carrossel)
+- **06h00 · FST-09 · Frases da Semana · Story: Contratar rápido para apagar incêndio costuma acender o próximo** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4048298958929672577
+- **06h00 · FS-50 · Frase da semana: A equipe faz o que você confere. O resto ela faz quando dá** (imagem) · publicado: https://www.instagram.com/p/Dguco3mlhVj/
+- **06h30 · ODM24 · Os Doutores · Frase de palco: quem já confiou em você** (imagem) · publicado: https://www.instagram.com/p/DgucqXhFr99/
+- **07h00 · PR-01 · Reels · Palestra: o teste do celular** (reels) · publicado: https://www.instagram.com/reel/DgucsWzhT9M/
+- **12h30 · OD40 · Os Doutores · Marina senta com o Gabriel: quantas sessões pagam a máquina** (carrossel) · publicado: https://www.instagram.com/p/Dgu56p8muMI/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 10/12
 
-- **06h00 · FS-51 · Frase da semana: Contratar rápido para apagar incêndio costuma acender o próximo** (imagem)
-- **07h00 · PR-02 · Reels · Palestra: a dor de toda consultoria** (reels)
-- **12h30 · OD41 · Os Doutores · O lado da Kelly** (carrossel)
+- **06h00 · FS-51 · Frase da semana: Contratar rápido para apagar incêndio costuma acender o próximo** (imagem) · publicado: https://www.instagram.com/p/DgwyCGYFo75/
+- **07h00 · PR-02 · Reels · Palestra: a dor de toda consultoria** (reels) · publicado: https://www.instagram.com/reel/Dgw456tuVWQ/
+- **12h30 · OD41 · Os Doutores · O lado da Kelly** (carrossel) · publicado: https://www.instagram.com/p/Dgxet0_EdyS/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h30 · L4-29 · O ano de 2027 da sua clínica numa folha** (carrossel)
+- **18h30 · L4-29 · O ano de 2027 da sua clínica numa folha** (carrossel) · publicado: https://www.instagram.com/p/DgyjDlNFpjJ/
   - Stories: Caixinha: "Se a sua clínica tivesse um projeto só em 2027, qual seria?"
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 11/12
 
-- **06h00 · FST-10 · Frases da Semana · Story: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (story)
-- **06h00 · FS-52 · Frase da semana: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (imagem)
-- **07h00 · PR-03 · Reels · Palestra: depois do expediente, quem responde?** (reels)
-- **12h30 · OD42 · Os Doutores · Joana senta com o Gabriel: o sábado** (carrossel)
+- **06h00 · FST-10 · Frases da Semana · Story: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4049680884840145334
+- **06h00 · FS-52 · Frase da semana: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (imagem) · publicado: https://www.instagram.com/p/DgzW2Zclj8b/
+- **07h00 · PR-03 · Reels · Palestra: depois do expediente, quem responde?** (reels) · publicado: https://www.instagram.com/reel/DgzdtDVCfGO/
+- **12h30 · OD42 · Os Doutores · Joana senta com o Gabriel: o sábado** (carrossel) · publicado: https://www.instagram.com/p/Dg0DhDwoWgZ/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h30 · L4-31 · Pode cobrar taxa de falta?** (carrossel)
+- **18h30 · L4-31 · Pode cobrar taxa de falta?** (carrossel) · publicado: https://www.instagram.com/p/Dg0ss3qCVsY/
   - Stories: Enquete: "Você cobra taxa de falta?" · Cobro / Não cobro.
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 12/12
 
-- **06h00 · FS-53 · Frase da semana: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (imagem)
-- **06h30 · ODM23 · Os Doutores · Frase de palco: uma coisa por semana** (imagem)
-- **07h00 · PR-04 · Reels · Palestra: o colega blogueirinho** (reels)
-- **12h30 · OD43 · Os Doutores · Joana: sábado, 7h, a clínica fechada e o WhatsApp não** (carrossel)
+- **06h00 · FS-53 · Frase da semana: Seu paciente compara o seu atendimento com o melhor que ele já recebeu na vida** (imagem) · publicado: https://www.instagram.com/p/Dg17n2-FeHt/
+- **06h30 · ODM23 · Os Doutores · Frase de palco: uma coisa por semana** (imagem) · publicado: https://www.instagram.com/p/Dg1_DrPEZhC/
+- **07h00 · PR-04 · Reels · Palestra: o colega blogueirinho** (reels) · publicado: https://www.instagram.com/reel/Dg2CjyBPARj/
+- **07h30 · DEP-01 · Reels · Depoimento: Elza Ribeiro, gerente da Gastrovie** (reels) · publicado: https://www.instagram.com/reel/Dg2GGYMtLO9/
+  - Lembrete: V2 de 12/12: telas do placar intercaladas com a Elza e trilha mais animada. 07h00 já era do PR-04, por isso 07h30.
+- **12h30 · OD43 · Os Doutores · Joana: sábado, 7h, a clínica fechada e o WhatsApp não** (carrossel) · publicado: https://www.instagram.com/p/Dg2oUBam97z/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 13/12
 
-- **06h00 · FS-11 · Frase da semana: A equipe não lê o que você pensa. Ela repete o que você tolera** (imagem)
-- **07h00 · PR-05 · Reels · Palestra: eu demito a atendente?** (reels)
-- **12h30 · OD44 · Os Doutores · Carolina: a matéria no portal e o caixa negativo** (carrossel)
+- **06h00 · FS-11 · Frase da semana: A equipe não lê o que você pensa. Ela repete o que você tolera** (imagem) · publicado: https://www.instagram.com/p/Dg4gaxsHB94/
+- **07h00 · PR-05 · Reels · Palestra: eu demito a atendente?** (reels) · publicado: https://www.instagram.com/reel/Dg4nStjPdr1/
+- **12h30 · OD44 · Os Doutores · Carolina: a matéria no portal e o caixa negativo** (carrossel) · publicado: https://www.instagram.com/p/Dg5NFweFBjG/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 14/12
 
-- **06h00 · FS-12 · Frase da semana: Se só você fecha orçamento, toda folga sua custa faturamento** (imagem)
-- **06h30 · L4-36 · Comissão sem regra escrita é briga com data marcada.** (imagem)
+- **06h00 · FS-12 · Frase da semana: Se só você fecha orçamento, toda folga sua custa faturamento** (imagem) · publicado: https://www.instagram.com/p/Dg7FNp7lqqz/
+- **06h30 · L4-36 · Comissão sem regra escrita é briga com data marcada.** (imagem) · publicado: https://www.instagram.com/p/Dg7IpXHjlpw/
   - Stories: Enquete: "A regra de comissão da sua clínica está escrita?" · Está / Está na cabeça.
-- **07h00 · PR-06 · Reels · Palestra: não administra a clínica sem exame** (reels)
-- **12h30 · OD45 · Os Doutores · Mauro senta com o Gabriel: o dinheiro que não entrou** (carrossel)
+- **07h00 · PR-06 · Reels · Palestra: não administra a clínica sem exame** (reels) · publicado: https://www.instagram.com/reel/Dg7MFzAiYrH/
+- **12h30 · OD45 · Os Doutores · Mauro senta com o Gabriel: o dinheiro que não entrou** (carrossel) · publicado: https://www.instagram.com/p/Dg7x5CeFNF1/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h30 · L4-37 · Vai fechar no recesso? 3 mensagens para mandar hoje** (carrossel)
+- **18h30 · L4-37 · Vai fechar no recesso? 3 mensagens para mandar hoje** (carrossel) · publicado: https://www.instagram.com/p/Dg8bFedmgaQ/
   - Stories: Caixinha: "Qual mensagem a sua clínica manda no recesso?"
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 15/12
 
-- **06h00 · FS-54 · Frase da semana: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (imagem)
-- **06h30 · L4-38 · Você fecha dezembro no azul e janeiro no cheque especial.** (imagem)
+- **06h00 · FS-54 · Frase da semana: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (imagem) · publicado: https://www.instagram.com/p/Dg9qAhulZRV/
+- **06h30 · L4-38 · Você fecha dezembro no azul e janeiro no cheque especial.** (imagem) · publicado: https://www.instagram.com/p/Dg9tcQyG7i4/
   - Stories: Enquete: "A sua clínica tem reserva para janeiro?" · Tem / Vai dar um jeito.
-- **07h00 · PR-07 · Reels · Palestra: em quanto tempo a sua clínica responde** (reels)
-- **12h30 · OD46 · Os Doutores · Carolina senta com o Gabriel: o modelo de negócio na ponta do lápis** (carrossel)
+- **07h00 · PR-07 · Reels · Palestra: em quanto tempo a sua clínica responde** (reels) · publicado: https://www.instagram.com/reel/Dg9w4zAqM4m/
+- **12h30 · OD46 · Os Doutores · Carolina senta com o Gabriel: o modelo de negócio na ponta do lápis** (carrossel) · publicado: https://www.instagram.com/p/Dg-XTTOESn3/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
-- **18h30 · L4-39 · Férias da equipe em janeiro sem a agenda parar** (carrossel)
+- **18h30 · L4-39 · Férias da equipe em janeiro sem a agenda parar** (carrossel) · publicado: https://www.instagram.com/p/Dg-_4hYoEBL/
   - Stories: Enquete: "A escala de férias da sua equipe já está pronta?" · Pronta / Ainda não.
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 16/12
 
-- **06h00 · FST-11 · Frases da Semana · Story: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (story)
-- **07h00 · PR-08 · Reels · Palestra: IA mais barata e a entrega (Etyelle Alves)** (reels)
-- **12h30 · OD47 · Os Doutores · Marcelo: nove 'vou pensar' na semana. Nenhum voltou** (carrossel)
+- **06h00 · FST-11 · Frases da Semana · Story: Ser excelente no que faz te trouxe até aqui. Daqui para frente, você vai precisar de equipe** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4053304765602011884
+- **07h00 · PR-08 · Reels · Palestra: IA mais barata e a entrega (Etyelle Alves)** (reels) · publicado: https://www.instagram.com/reel/DhAVrktKY3C/
+- **12h30 · OD47 · Os Doutores · Marcelo: nove 'vou pensar' na semana. Nenhum voltou** (carrossel) · publicado: https://www.instagram.com/p/DhA7fE-nK9A/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 17/12
 
-- **06h00 · OD48 · Os Doutores · Frase: o preço dito baixinho** (imagem)
-- **07h00 · PR-09 · Reels · Palestra: por que a gente criou a IAra** (reels)
+- **06h00 · OD48 · Os Doutores · Frase: o preço dito baixinho** (imagem) · publicado: https://www.instagram.com/p/DhCzmSMG4uV/
+- **07h00 · PR-09 · Reels · Palestra: por que a gente criou a IAra** (reels) · publicado: https://www.instagram.com/reel/DhC6ebto5AZ/
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 18/12
 
-- **06h00 · FST-12 · Frases da Semana · Story: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (story)
-- **12h30 · OD49 · Os Doutores · Helena monta a tabela de 2027** (carrossel)
+- **06h00 · FST-12 · Frases da Semana · Story: Confraternização boa não apaga um ano de combinados que você não cumpriu com a equipe** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4054754320075968010
+- **12h30 · OD49 · Os Doutores · Helena monta a tabela de 2027** (carrossel) · publicado: https://www.instagram.com/p/DhGFFUSkTPN/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 19/12
 
-- **06h00 · FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito** (imagem)
-- **12h30 · OD50 · Os Doutores · Ricardo senta com o Gabriel: ele tem razão** (carrossel)
+- **06h00 · FS-49 · Frase da semana: Planilha que ninguém abre é só um arquivo bonito** (imagem) · publicado: https://www.instagram.com/p/DhH9MCVFoT9/
+- **12h30 · OD50 · Os Doutores · Ricardo senta com o Gabriel: ele tem razão** (carrossel) · publicado: https://www.instagram.com/p/DhIp42AEVqn/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 20/12
 
-- **06h00 · FS-13 · Frase da semana: Neste Natal, desligue o celular da clínica. Se nada parar, você fez um bom ano** (imagem)
-- **12h30 · OD51 · Os Doutores · Augusto: o vídeo de jargão com 40 visualizações e o novinho lotado** (carrossel)
+- **06h00 · FS-13 · Frase da semana: Neste Natal, desligue o celular da clínica. Se nada parar, você fez um bom ano** (imagem) · publicado: https://www.instagram.com/p/DhKh-1_HFyc/
+- **12h30 · OD51 · Os Doutores · Augusto: o vídeo de jargão com 40 visualizações e o novinho lotado** (carrossel) · publicado: https://www.instagram.com/p/DhLOqBsG25B/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 21/12
 
-- **06h00 · FS-14 · Frase da semana: Última segunda antes do Natal: agradeça à sua equipe pelo nome, não pelo grupo** (imagem)
-- **12h30 · OD55 · Os Doutores · Otávio: o primeiro domingo sem responder paciente** (carrossel)
+- **06h00 · FS-14 · Frase da semana: Última segunda antes do Natal: agradeça à sua equipe pelo nome, não pelo grupo** (imagem) · publicado: https://www.instagram.com/p/DhNGxuFlf7p/
+- **12h30 · OD55 · Os Doutores · Otávio: o primeiro domingo sem responder paciente** (carrossel) · publicado: https://www.instagram.com/p/DhNzc3kmzJL/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 22/12
 
-- **06h00 · FS-55 · Frase da semana: Deixe por escrito quem resolve o quê até janeiro. Assim o seu Natal é seu** (imagem)
-- **12h30 · OD62 · Os Doutores · Lívia: 22h, o grupo da equipe e a briga pela comissão** (carrossel)
+- **06h00 · FS-55 · Frase da semana: Deixe por escrito quem resolve o quê até janeiro. Assim o seu Natal é seu** (imagem) · publicado: https://www.instagram.com/p/DhPrklulZzR/
+- **12h30 · OD62 · Os Doutores · Lívia: 22h, o grupo da equipe e a briga pela comissão** (carrossel) · publicado: https://www.instagram.com/p/DhQYRe9kaEM/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-01 · Reels · 300 cirurgias por ano e ainda responde paciente à noite** (reels) · publicado: https://www.instagram.com/reel/DhRE17eJdWh/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 23/12
 
-- **06h00 · OD54 · Os Doutores · Frase: descanso também é gestão** (imagem)
-- **06h30 · FST-13 · Frases da Semana · Story: Deixe por escrito quem resolve o quê até janeiro. Assim o seu Natal é seu** (story)
+- **06h00 · OD54 · Os Doutores · Frase: descanso também é gestão** (imagem) · publicado: https://www.instagram.com/p/DhSQXhkEVPv/
+- **06h30 · FST-13 · Frases da Semana · Story: Deixe por escrito quem resolve o quê até janeiro. Assim o seu Natal é seu** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4058393298578659697
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-02 · Reels · O golpe do exame falso** (reels) · publicado: https://www.instagram.com/reel/DhTpo45u55A/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 24/12
 
-- **06h00 · FS-56 · Frase da semana: Hoje a clínica pode esperar. Quem está na sua mesa, não** (imagem)
-- **12h30 · OD52 · Os Doutores · Véspera de Natal: a clínica fecha, o WhatsApp não** (carrossel)
+- **06h00 · FS-56 · Frase da semana: Hoje a clínica pode esperar. Quem está na sua mesa, não** (imagem) · publicado: https://www.instagram.com/p/DhU1jATllUO/
+- **12h30 · OD52 · Os Doutores · Véspera de Natal: a clínica fecha, o WhatsApp não** (carrossel) · publicado: https://www.instagram.com/p/DhVh1svkUUG/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-03 · Reels · Tem paciente mandando flores para a IAra** (reels) · publicado: https://www.instagram.com/reel/DhWOiB8xCaQ/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 25/12
 
-- **06h00 · FST-14 · Frases da Semana · Story: Hoje a clínica pode esperar. Quem está na sua mesa, não** (story)
-- **12h30 · OD53 · Os Doutores · Natal de plantão. O último** (carrossel)
+- **06h00 · FST-14 · Frases da Semana · Story: Hoje a clínica pode esperar. Quem está na sua mesa, não** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4059827744850810773
+- **12h30 · OD53 · Os Doutores · Natal de plantão. O último** (carrossel) · publicado: https://www.instagram.com/p/DhYGoi2lRP0/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-04 · Reels · Quem escreve é a família** (reels) · publicado: https://www.instagram.com/reel/DhYzVArPsl9/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 26/12
 
-- **12h30 · OD56 · Os Doutores · Fábio: na ceia, cada parente deu um conselho** (carrossel)
+- **12h30 · OD56 · Os Doutores · Fábio: na ceia, cada parente deu um conselho** (carrossel) · publicado: https://www.instagram.com/p/DharbonlrUo/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-05 · Reels · Investiu R$ 1,2 milhão na clínica e quer passar por 600 mil** (reels) · publicado: https://www.instagram.com/reel/DhbYBY_scQ-/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 27/12
 
-- **06h00 · FS-15 · Frase da semana: Antes de escrever metas para 2027, escreva o que você não quer repetir de 2026** (imagem)
-- **12h30 · OD58 · Os Doutores · Thiago: a clínica dos sonhos aberta e vazia** (carrossel)
+- **06h00 · FS-15 · Frase da semana: Antes de escrever metas para 2027, escreva o que você não quer repetir de 2026** (imagem) · publicado: https://www.instagram.com/p/DhcjjDUFvJV/
+- **12h30 · OD58 · Os Doutores · Thiago: a clínica dos sonhos aberta e vazia** (carrossel) · publicado: https://www.instagram.com/p/DhdQPYVlqUL/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-06 · Reels · Quanto custa perder um cliente?** (reels) · publicado: https://www.instagram.com/reel/Dhd80jUP13O/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 28/12
 
-- **06h00 · FS-16 · Frase da semana: Última segunda do ano: quem da sua equipe você contrataria de novo hoje** (imagem)
-- **12h30 · OD57 · Os Doutores · Você fechou o ano sem saber quanto ganhou** (carrossel)
+- **06h00 · FS-16 · Frase da semana: Última segunda do ano: quem da sua equipe você contrataria de novo hoje** (imagem) · publicado: https://www.instagram.com/p/DhfIV4FG9Sc/
+- **12h30 · OD57 · Os Doutores · Você fechou o ano sem saber quanto ganhou** (carrossel) · publicado: https://www.instagram.com/p/Dhf1B2NFUsE/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-07 · Reels · Feriado prolongado: como ficou o WhatsApp da clínica na segunda?** (reels) · publicado: https://www.instagram.com/reel/DhghshfvdWj/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 29/12
 
-- **06h00 · FS-57 · Frase da semana: Meta sem dono vira desejo de ano novo** (imagem)
-- **12h30 · OD63 · Os Doutores · Eduardo: o bônus que virou salário** (carrossel)
+- **06h00 · FS-57 · Frase da semana: Meta sem dono vira desejo de ano novo** (imagem) · publicado: https://www.instagram.com/p/DhhtPwrEc9P/
+- **12h30 · OD63 · Os Doutores · Eduardo: o bônus que virou salário** (carrossel) · publicado: https://www.instagram.com/p/DhiZ03LkRUw/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-08 · Reels · Quem apaga a luz da clínica é você** (reels) · publicado: https://www.instagram.com/reel/DhjGaCvJfNe/
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 30/12
 
-- **06h00 · FST-15 · Frases da Semana · Story: Quem fecha o ano sem saber o lucro começa o próximo no escuro** (story)
-- **12h30 · OD64 · Os Doutores · Jorge: o melhor neurologista do estado, com recepção de posto** (carrossel)
+- **06h00 · FST-15 · Frases da Semana · Story: Quem fecha o ano sem saber o lucro começa o próximo no escuro** (story) · publicado: https://www.instagram.com/stories/gabrielcampaner/4063451624294966229
+- **12h30 · OD64 · Os Doutores · Jorge: o melhor neurologista do estado, com recepção de posto** (carrossel) · publicado: https://www.instagram.com/p/Dhk-nf7oFTW/
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-09 · Reels · R$ 81 mil por ano em hora perdida** (reels)
+- **19h00 · CR-03-S · Story · Veja a evolução desta cliente (2025 x 2026)** (story)
+- **19h00 · CR-03 · Clínica do interior quase dobra o faturamento** (carrossel)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 31/12
@@ -886,6 +899,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD59 · Os Doutores · Último dia do ano: você vai prometer de novo** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-10 · Reels · Você sabe a miligrama do Botox. E os números da clínica?** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 01/01
@@ -894,6 +908,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD60 · Os Doutores · Os doutores em 2027** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-11 · Reels · 27 dias em Israel e a ideia que virou a IAra** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 02/01
@@ -902,12 +917,14 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD65 · Os Doutores · Estreia da temporada 2: os doutores voltaram, e dois chegaram** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-12 · Reels · Os novinhos estão tomando a minha agenda** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 03/01
 
 - **06h00 · OD66 · Os Doutores · Frase: meta sem a conta da hora é chute com data marcada** (imagem)
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-13 · Reels · O paciente estava na sua frente e não fechou** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 04/01
@@ -916,6 +933,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD67 · Os Doutores · Você acordou hoje com 30 minutos marcados na agenda** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-14 · Reels · Uma manhã na recepção da clínica** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 05/01
@@ -923,6 +941,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD68 · Os Doutores · Thiago senta com o Gabriel: o raio de 5 km e o ponto de equilíbrio** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-15 · Reels · A IA de 99 reais marcou paciente às 3 da manhã** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 06/01
@@ -931,6 +950,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD69 · Os Doutores · Notícia: começou a CBS. O que muda no preço da clínica** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-16 · Reels · Quanto é o Botox? E nunca mais responde** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 07/01
@@ -938,6 +958,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD70 · Os Doutores · Helena: o primeiro paciente reclamou do reajuste** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-17 · Reels · Doutor tão bom, mas ninguém me responde** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 08/01
@@ -946,6 +967,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD71 · Os Doutores · Augusto senta com o Gabriel: o currículo em frase de paciente** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-18 · Reels · Cinco vagas na agenda em pleno feriado (Etyelle Alves)** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 09/01
@@ -953,6 +975,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD72 · Os Doutores · Caio: a primeira tarde fixa de consultório** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-19 · Reels · Um terço das conversas chega com a clínica fechada** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 10/01
@@ -961,6 +984,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD73 · Os Doutores · Notícia: os cinco números que 2026 mostrou para quem tem clínica** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-20 · Reels · Era só abrir a clínica e o paciente ia chover** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 11/01
@@ -969,6 +993,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD74 · Os Doutores · Marcelo senta com o Gabriel: quem vende é o médico** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-21 · Reels · O objetivo não é demitir, é não inchar a folha** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 12/01
@@ -976,6 +1001,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD75 · Os Doutores · Thiago: o ano inteiro numa folha só** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-22 · Reels · Quanto custa a consulta? É 400. Acabou.** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 13/01
@@ -984,6 +1010,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD76 · Os Doutores · Você acordou hoje e a recepção sai mais cedo** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-23 · Reels · A clínica que cresce agora contrata funcionários de IA** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 14/01
@@ -991,6 +1018,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD77 · Os Doutores · Henrique senta com o Gabriel: os três números que se cobra de uma agência** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-24 · Reels · O paciente escolhe quem responde primeiro** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sexta, 15/01
@@ -999,6 +1027,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD78 · Os Doutores · Bia: ano novo, imersão nova** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-25 · Reels · R$ 123 mil em 12 dias porque ela assumiu o telefone** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## sábado, 16/01
@@ -1007,12 +1036,14 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD79 · Os Doutores · Jorge senta com o Gabriel: a jornada da porta até o dia seguinte** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-26 · Reels · A IAra ganha chocolate dos pacientes (Etyelle Alves)** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## domingo, 17/01
 
 - **06h00 · OD80 · Os Doutores · Frase: desconto dado antes de o paciente pedir é margem jogada fora** (imagem)
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-27 · Reels · O paciente que só manda a foto do exame** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## segunda, 18/01
@@ -1021,6 +1052,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD81 · Os Doutores · Notícia: o WhatsApp da clínica mudou** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-28 · Reels · Um contato não fecha tratamento** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## terça, 19/01
@@ -1028,6 +1060,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD82 · Os Doutores · Lívia senta com o Gabriel: o placar da equipe e a tóxica que sabe** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-29 · Reels · Uma secretária que faça tudo, pelo salário mínimo** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quarta, 20/01
@@ -1036,6 +1069,7 @@ Gerada em 08/12/2026, 19:10:08. 181 posts agendados, 3 pendentes. Stories com en
 - **12h30 · OD83 · Os Doutores · Joana: a primeira semana de férias desde 2023** (carrossel)
   - Lembrete: Ative o rótulo de IA no post publicado (a API não marca).
 - 15h00 · seu vídeo gravado (você posta)
+- **19h00 · PB-30 · Reels · Todo mundo aqui quer mais dinheiro no bolso, ou não?** (reels)
 - 20h00 · teste de vídeo com IA (você posta)
 
 ## quinta, 21/01

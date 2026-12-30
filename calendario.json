@@ -6228,7 +6228,7 @@
       "quando": "2026-12-09T18:30:00-03:00",
       "tipo": "imagem",
       "status": "pausado",
-      "pendencia": "",
+      "pendencia": "data comemorativa já passou (09/12/2026)",
       "obs": "",
       "stories": "Caixinha: \"Qual é a meta da sua clínica para 2027, em número?\"",
       "legenda": "Meta para clínica em 2027: GPS sem destino não recalcula rota.\n\n\"Crescer\" não é meta. Meta é número por semana: quantas consultas, qual ocupação, qual margem. Com isso, cada desvio aparece cedo.\n\nNa quinta, eu mostro como caber o ano numa folha.\n\nSalva para a reunião de planejamento.\n\n#gestaodeclinicas #planejamento #metas #donodeclinica",
@@ -6573,7 +6573,7 @@
       "quando": "2026-12-12T18:30:00-03:00",
       "tipo": "carrossel",
       "status": "pausado",
-      "pendencia": "",
+      "pendencia": "data comemorativa já passou (12/12/2026)",
       "obs": "",
       "stories": "Enquete: \"A sua clínica vai fechar no fim do ano?\" · Vai / Não vai.",
       "legenda": "Recesso de fim de ano na clínica: o paciente não some, ele procura quem respondeu.\n\nDuas clínicas fecham no mesmo dia. Uma avisa com data, marca os retornos de janeiro e deixa uma resposta automática com o contato de urgência. A outra avisa \"quando der\".\n\nAs duas descansam. Só uma volta com a agenda começando cheia.\n\nManda para a sua recepção antes do dia 20.\n\n#gestaodeclinicas #recepcao #agenda #atendimentoaopaciente",
@@ -7635,6 +7635,44 @@
       "origem": "palestras-25-11-e-09-12",
       "fixo": true,
       "capa": "midia/2026-12-30_pb-09/capa.jpg"
+    },
+    {
+      "id": "CR-03-S",
+      "titulo": "Story · Veja a evolução desta cliente (2025 x 2026)",
+      "quando": "2026-12-30T19:00:00-03:00",
+      "tipo": "story",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "",
+      "midias": [
+        "midia/2026-12-30_cr-03-s/01.jpg"
+      ],
+      "origem": "2026-12-30_clinica-do-interior/story",
+      "fixo": true
+    },
+    {
+      "id": "CR-03",
+      "titulo": "Clínica do interior quase dobra o faturamento",
+      "quando": "2026-12-30T19:00:00-03:00",
+      "tipo": "carrossel",
+      "status": "agendado",
+      "pendencia": "",
+      "obs": "",
+      "stories": "",
+      "legenda": "Uma clínica de harmonização facial no interior do Ceará, numa cidade com menos de 100 mil habitantes, quase dobrou o faturamento em um ano.\n\n2025: R$ 463.247,17\n2026: R$ 822.977,26\n\nSão 78% a mais, em um ano difícil. E teve desafio no caminho, daqueles que fazem muita gente parar. Ela não parou.\n\nO que mudou foi a construção, mês a mês. A clínica atendeu 53% mais, e cada atendimento passou a valer 16% mais. Uma conta multiplica a outra.\n\nO nosso trabalho é sério e é de construção. A gente não promete loucura. Executa junto, todo mês, até que alguém olha de fora e acha que foi milagre.\n\nA meta dela para 2027 é chegar a R$ 1 milhão.\n\nManda para um colega que pensou em desistir este ano.\n\nDados do sistema da clínica, só atendimentos finalizados. É o resultado desta cliente, e cada clínica tem a sua realidade.\n\n#gestaodeclinicas #harmonizacaofacial #donodeclinica #ceara",
+      "midias": [
+        "midia/2026-12-30_clinica-do-interior/01.jpg",
+        "midia/2026-12-30_clinica-do-interior/02.jpg",
+        "midia/2026-12-30_clinica-do-interior/03.jpg",
+        "midia/2026-12-30_clinica-do-interior/04.jpg",
+        "midia/2026-12-30_clinica-do-interior/05.jpg",
+        "midia/2026-12-30_clinica-do-interior/06.jpg",
+        "midia/2026-12-30_clinica-do-interior/07.jpg"
+      ],
+      "origem": "2026-12-30_clinica-do-interior",
+      "fixo": true
     },
     {
       "id": "FS-58",
